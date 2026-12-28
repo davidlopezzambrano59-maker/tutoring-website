@@ -4472,3 +4472,14 @@ p {
     font-weight: 600;
     margin-right: var(--spacing-sm);
 }
+
+/* Video watch-button (used until videos are on YouTube) */
+.qp-videolink {
+    background: var(--gray-50);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--border-radius-md);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-xl) 0;
+    text-align: center;
+}
+.qp-videolink p { margin: 0 0 var(--spacing-md); color: var(--gray-600); font-size: var(--font-size-sm); }
