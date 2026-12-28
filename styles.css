@@ -4493,15 +4493,15 @@ p {
    second line (which made the bar taller again).
    ============================================================ */
 
-.nav-logo { height: 54px; padding: 2px; }
+.nav-logo { height: 68px; padding: 2px; }
 .nav-container { padding: 6px var(--spacing-xl); }
 .nav-menu { gap: var(--spacing-lg); }
 .nav-link, .nav-cta { white-space: nowrap; }
 
 /* Clear the fixed navbar */
-.hero { padding-top: 84px; }
-.page-header { padding-top: 104px; }
-.questions-header { padding-top: 104px; }
+.hero { padding-top: 116px; }
+.page-header { padding-top: 118px; }
+.questions-header { padding-top: 118px; }
 
 /* Hamburger from 991px down, so the desktop menu never wraps */
 @media (max-width: 991px) {
@@ -4523,8 +4523,8 @@ p {
 }
 
 @media (max-width: 768px) {
-    .nav-logo { height: 46px; }
-    .hero { padding-top: 76px; }
-    .page-header { padding-top: 92px; }
-    .questions-header { padding-top: 92px; }
+    .nav-logo { height: 56px; }
+    .hero { padding-top: 104px; }
+    .page-header { padding-top: 104px; }
+    .questions-header { padding-top: 104px; }
 }
