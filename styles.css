@@ -4132,3 +4132,226 @@ p {
 .z-30 { z-index: 30; }
 .z-40 { z-index: 40; }
 .z-50 { z-index: 50; }
+
+/* ============================================================
+   AQA QUESTION PAGES
+   Shared styles for the question hub, section pages and
+   individual specification-point question sets.
+   All classes prefixed .qp- to avoid collisions.
+   ============================================================ */
+
+.qp-main {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: var(--spacing-2xl) var(--spacing-lg) var(--spacing-3xl);
+}
+
+.qp-crumbs {
+    font-size: var(--font-size-sm);
+    color: var(--gray-500);
+    margin-bottom: var(--spacing-lg);
+}
+.qp-crumbs a { color: var(--primary-color); text-decoration: none; }
+.qp-crumbs a:hover { text-decoration: underline; }
+
+.qp-main h2 {
+    font-size: var(--font-size-2xl);
+    color: var(--gray-900);
+    margin: var(--spacing-2xl) 0 var(--spacing-md);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 2px solid var(--gray-200);
+}
+.qp-main h3 {
+    font-size: var(--font-size-sm);
+    color: var(--gray-500);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: var(--spacing-xl) 0 var(--spacing-sm);
+}
+.qp-lede { font-size: var(--font-size-lg); color: var(--gray-600); margin-bottom: var(--spacing-xl); }
+
+/* Specification coverage panel */
+.qp-spec {
+    background: var(--gray-50);
+    border-left: 3px solid var(--primary-color);
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
+    margin: var(--spacing-lg) 0;
+}
+.qp-spec h2 {
+    font-size: var(--font-size-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gray-500);
+    border: 0;
+    padding: 0;
+    margin: 0 0 var(--spacing-sm);
+}
+.qp-spec ul { margin: 0; padding-left: var(--spacing-lg); }
+
+/* Data / constants panel */
+.qp-data {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: var(--border-radius-md);
+    padding: var(--spacing-md) var(--spacing-lg);
+    margin: var(--spacing-lg) 0;
+    font-size: var(--font-size-sm);
+}
+.qp-data strong {
+    display: block;
+    font-size: var(--font-size-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--warning-color);
+    margin-bottom: var(--spacing-sm);
+}
+.qp-data ul { margin: 0; padding-left: var(--spacing-lg); columns: 2; }
+
+/* Difficulty tier badges */
+.qp-tier {
+    display: inline-block;
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    vertical-align: middle;
+    margin-left: var(--spacing-sm);
+}
+.qp-t1 { background: #e7f5ee; color: var(--success-color); }
+.qp-t2 { background: #e8eefb; color: var(--primary-color); }
+.qp-t3 { background: #fdeceb; color: var(--error-color); }
+.qp-t4 { background: #f1e9fd; color: #7c3aed; }
+
+/* Question card */
+.qp-q {
+    border: 1px solid var(--gray-200);
+    border-radius: var(--border-radius-md);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-md) 0;
+    box-shadow: var(--shadow-sm);
+}
+.qp-q > p:first-child { margin-top: 0; }
+.qp-marks { float: right; font-weight: 700; color: var(--gray-500); font-size: var(--font-size-sm); }
+
+/* Collapsible reveals */
+.qp-reveals { margin-top: var(--spacing-md); display: flex; flex-wrap: wrap; gap: var(--spacing-sm); }
+.qp-reveals details {
+    flex: 1 1 100%;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--border-radius-sm);
+    overflow: hidden;
+}
+.qp-reveals summary {
+    cursor: pointer;
+    padding: 0.6rem 0.9rem;
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+    background: var(--gray-50);
+    list-style: none;
+    user-select: none;
+}
+.qp-reveals summary::-webkit-details-marker { display: none; }
+.qp-reveals summary::before {
+    content: "\25B8";
+    display: inline-block;
+    margin-right: var(--spacing-sm);
+    transition: transform 0.15s;
+    color: var(--gray-400);
+}
+.qp-reveals details[open] summary::before { transform: rotate(90deg); }
+.qp-reveals .qp-body { padding: var(--spacing-md); border-top: 1px solid var(--gray-200); }
+.qp-reveals .qp-body ul { margin: 0; padding-left: var(--spacing-lg); }
+.qp-reveals .qp-body p { margin: 0 0 var(--spacing-sm); }
+.qp-reveals .qp-body p:last-child { margin-bottom: 0; }
+.qp-ms summary { color: var(--primary-color); }
+.qp-tip summary { color: var(--warning-color); }
+.qp-lost summary { color: var(--error-color); }
+
+/* Spec-point listing (hub and section pages) */
+.qp-points { list-style: none; margin: 0; padding: 0; }
+.qp-points li {
+    padding: 0.65rem 0;
+    border-bottom: 1px solid var(--gray-200);
+}
+.qp-points li:last-child { border-bottom: 0; }
+.qp-pt {
+    font-variant-numeric: tabular-nums;
+    color: var(--gray-500);
+    font-size: var(--font-size-sm);
+    margin-right: var(--spacing-sm);
+}
+.qp-name a { color: var(--primary-color); text-decoration: none; font-weight: 600; }
+.qp-name a:hover { text-decoration: underline; }
+.qp-ready {
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--success-color);
+    background: #e7f5ee;
+    padding: 0.15rem 0.45rem;
+    border-radius: var(--border-radius-sm);
+    margin-left: var(--spacing-sm);
+}
+.qp-soon { font-size: var(--font-size-sm); color: var(--gray-400); font-style: italic; margin-left: var(--spacing-sm); }
+.qp-desc { display: block; color: var(--gray-500); font-size: var(--font-size-sm); margin-top: 0.2rem; }
+
+/* Section intro note */
+.qp-note { color: var(--gray-600); margin: var(--spacing-sm) 0 var(--spacing-md); }
+.qp-alevel {
+    display: inline-block;
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    background: #f1e9fd;
+    color: #7c3aed;
+    padding: 0.2rem 0.5rem;
+    border-radius: 999px;
+    vertical-align: middle;
+    margin-left: var(--spacing-sm);
+}
+.qp-section { border-top: 2px solid var(--gray-200); padding-top: var(--spacing-sm); margin-top: var(--spacing-2xl); }
+
+/* Tables (equations, paper structure) */
+.qp-table { width: 100%; border-collapse: collapse; margin: var(--spacing-md) 0; font-size: var(--font-size-sm); }
+.qp-table th, .qp-table td { text-align: left; padding: 0.55rem 0.4rem; border-bottom: 1px solid var(--gray-200); vertical-align: top; }
+.qp-table th { font-size: var(--font-size-xs); text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-500); }
+.qp-table td.qp-eq { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; white-space: nowrap; }
+
+/* Common mistakes list */
+.qp-mistakes li { margin-bottom: var(--spacing-sm); }
+
+/* Figures */
+.qp-main figure { margin: var(--spacing-md) 0; text-align: center; }
+.qp-main figcaption { font-size: var(--font-size-sm); color: var(--gray-500); margin-top: var(--spacing-sm); }
+.qp-main svg { max-width: 100%; height: auto; }
+
+/* Inline CTA */
+.qp-cta {
+    border: 1px solid var(--gray-200);
+    border-radius: var(--border-radius-md);
+    padding: var(--spacing-xl);
+    margin: var(--spacing-2xl) 0;
+    text-align: center;
+    background: var(--gray-50);
+}
+.qp-cta p { margin-bottom: var(--spacing-md); }
+
+/* Related links */
+.qp-related { background: var(--gray-50); padding: var(--spacing-lg); border-radius: var(--border-radius-md); margin: var(--spacing-2xl) 0; }
+.qp-related ul { margin: var(--spacing-sm) 0 0; padding-left: var(--spacing-lg); columns: 2; }
+
+/* Prev / next */
+.qp-nextprev { display: flex; justify-content: space-between; gap: var(--spacing-md); margin: var(--spacing-2xl) 0; font-size: var(--font-size-sm); }
+.qp-nextprev a { color: var(--primary-color); text-decoration: none; }
+
+@media (max-width: 640px) {
+    .qp-main { padding: var(--spacing-xl) var(--spacing-md) var(--spacing-2xl); }
+    .qp-data ul, .qp-related ul { columns: 1; }
+    .qp-table td.qp-eq { white-space: normal; }
+    .qp-nextprev { flex-direction: column; }
+}
