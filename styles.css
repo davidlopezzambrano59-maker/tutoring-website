@@ -4483,3 +4483,48 @@ p {
     text-align: center;
 }
 .qp-videolink p { margin: 0 0 var(--spacing-md); color: var(--gray-600); font-size: var(--font-size-sm); }
+
+/* ============================================================
+   NAVBAR SIZING
+   The fixed navbar was about 128px tall because .nav-logo was set
+   to 120px, so it covered content sitting beneath it. These rules
+   bring it to roughly 74px, keep page content clear of it, and
+   switch to the hamburger before seven nav items can wrap onto a
+   second line (which made the bar taller again).
+   ============================================================ */
+
+.nav-logo { height: 54px; padding: 2px; }
+.nav-container { padding: 6px var(--spacing-xl); }
+.nav-menu { gap: var(--spacing-lg); }
+.nav-link, .nav-cta { white-space: nowrap; }
+
+/* Clear the fixed navbar */
+.hero { padding-top: 84px; }
+.page-header { padding-top: 104px; }
+.questions-header { padding-top: 104px; }
+
+/* Hamburger from 991px down, so the desktop menu never wraps */
+@media (max-width: 991px) {
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        padding: var(--spacing-lg);
+        gap: var(--spacing-md);
+        box-shadow: var(--shadow-lg);
+        border-top: 1px solid var(--gray-200);
+    }
+    .nav-menu.active { display: flex; }
+    .hamburger { display: flex; }
+}
+
+@media (max-width: 768px) {
+    .nav-logo { height: 46px; }
+    .hero { padding-top: 76px; }
+    .page-header { padding-top: 92px; }
+    .questions-header { padding-top: 92px; }
+}
