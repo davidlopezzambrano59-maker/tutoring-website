@@ -4528,3 +4528,48 @@ p {
     .page-header { padding-top: 104px; }
     .questions-header { padding-top: 104px; }
 }
+
+/* ============================================================
+   NOTES PAGES
+   ============================================================ */
+.qp-rule {
+    background: #fef2f2;
+    border-left: 3px solid var(--error-color);
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
+    margin: var(--spacing-lg) 0;
+}
+.qp-rule strong { display:block; font-size: var(--font-size-xs); text-transform: uppercase;
+    letter-spacing:.06em; color: var(--error-color); margin-bottom: var(--spacing-sm); }
+.qp-rule p:last-child { margin-bottom: 0; }
+
+.qp-note-box {
+    background: #faf5ff;
+    border-left: 3px solid #7c3aed;
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
+    margin: var(--spacing-lg) 0;
+}
+.qp-note-box strong { display:block; font-size: var(--font-size-xs); text-transform: uppercase;
+    letter-spacing:.06em; color:#7c3aed; margin-bottom: var(--spacing-sm); }
+.qp-note-box p:last-child { margin-bottom: 0; }
+
+.qp-eqn {
+    text-align: center;
+    font-size: var(--font-size-lg);
+    margin: var(--spacing-lg) 0;
+    padding: var(--spacing-md);
+    background: var(--gray-50);
+    border-radius: var(--border-radius-md);
+}
+.qp-eqn .qp-ann { display:block; font-size: var(--font-size-sm); color: var(--gray-500); margin-top: var(--spacing-sm); }
+
+.qp-twocol { display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-xl); margin: var(--spacing-lg) 0; }
+.qp-twocol > div { min-width: 0; }
+@media (max-width: 700px) { .qp-twocol { grid-template-columns: 1fr; } }
+
+.qp-toc { background: var(--gray-50); border-radius: var(--border-radius-md); padding: var(--spacing-lg); margin: var(--spacing-lg) 0 var(--spacing-2xl); }
+.qp-toc ol { margin: var(--spacing-sm) 0 0; padding-left: var(--spacing-lg); }
+.qp-toc li { margin-bottom: .3rem; }
+.qp-toc a { color: var(--primary-color); text-decoration: none; }
+.qp-toc a:hover { text-decoration: underline; }
