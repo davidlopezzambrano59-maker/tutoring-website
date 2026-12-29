@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQA A-Level Physics: Mechanics Revision Notes &mdash; Vectors, Moments, Motion &amp; Projectiles | DLZ Tutors</title>
+    <meta name="description" content="Full AQA A-level physics mechanics notes: resolving vectors, equilibrium and inclined planes, moments and couples, SUVAT and motion graphs, projectile motion, drag and terminal speed.">
+    <link rel="canonical" href="https://dlztutors.co.uk/aqa-mechanics-notes.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/logo.png">
+    <link rel="stylesheet" href="styles.css?v=4">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="images/logo.png" alt="DLZ Tutors Logo" class="nav-logo">
+                <div class="nav-text">
+                    <h2 class="brand-name">dlztutors</h2>
+                    <span class="nav-tagline handwriting">leveraging knowledge</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="questions.html" class="nav-link active">Questions</a></li>
+                <li><a href="materials.html" class="nav-link active">Notes</a></li>
+                <li><a href="course.html" class="nav-link">Tutoring</a></li>
+                <li><a href="insights.html" class="nav-link">Insights</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="booking.html" class="nav-cta">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header questions-header">
+        <div class="container">
+            <div class="header-content">
+                <span class="header-badge">Revision Notes</span>
+                <h1>AQA A-Level Physics: Mechanics</h1>
+                <p>Notes on specification points 3.4.1.1 to 3.4.1.4 &mdash; scalars and vectors, moments, motion along a straight line, and projectile motion.</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="qp-main">
+
+        <nav class="qp-crumbs" aria-label="Breadcrumb">
+            <a href="questions.html">AQA A-Level Physics Questions</a> &rsaquo; Mechanics notes
+        </nav>
+
+        <div class="qp-toc">
+            <strong>On this page</strong>
+            <ol><li><a href="#m1">Scalars and vectors</a> &mdash; 3.4.1.1</li><li><a href="#m2">Moments</a> &mdash; 3.4.1.2</li><li><a href="#m3">Motion along a straight line</a> &mdash; 3.4.1.3</li><li><a href="#m4">Projectile motion</a> &mdash; 3.4.1.4</li></ol>
+        </div>
+
+        <h2 id="m1">Scalars and vectors</h2>
+
+        <div class="qp-rule">
+            <strong>Definitions</strong>
+            <p>A <strong>scalar</strong> has magnitude but no direction &mdash; speed, mass, distance.</p>
+            <p>A <strong>vector</strong> has magnitude <em>and</em> direction &mdash; displacement, velocity, force, acceleration.</p>
+        </div>
+
+        <p>Any vector can be drawn as an arrow: the length gives the magnitude, the direction of the arrow gives the direction of the quantity. Vectors can be added either by scale drawing or by calculation.</p>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Adding vectors by scale drawing</h3>
+
+        <figure>
+        <svg viewBox="0 0 360 230" role="img" aria-label="Scale drawing of two displacement vectors from O to A to B, with the resultant drawn from O to B.">
+<line x1="40" y1="200" x2="160" y2="90" stroke="#1f2937" stroke-width="2"/><polygon points="160,90 156.7,97.3 152.5,92.7" fill="#1f2937"/><line x1="160" y1="90" x2="300" y2="150" stroke="#1f2937" stroke-width="2"/><polygon points="300,150 292.0,150.0 294.5,144.2" fill="#1f2937"/><line x1="40" y1="200" x2="300" y2="150" stroke="#b42318" stroke-width="2.5"/><polygon points="300,150 293.4,154.5 292.2,148.3" fill="#b42318"/><text x="30" y="208" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">O</text><text x="162" y="82" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">A</text><text x="306" y="150" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">B</text><text x="80" y="130" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">north-east</text><text x="215" y="105" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">south-east</text><text x="150" y="190" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#b42318" font-weight="normal">resultant OB</text><text x="250" y="210" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">scale: 1 cm = 1 km</text>
+        </svg>
+        <figcaption>Adding two displacement vectors by scale drawing. The resultant is the vector that closes the triangle.</figcaption>
+        </figure>
+
+        <figure>
+        <svg viewBox="0 0 360 230" role="img" aria-label="Two forces of 8 kilonewtons at 40 degrees, and the closed triangle used to find their resultant.">
+<line x1="60" y1="190" x2="160" y2="80" stroke="#1e3a8a" stroke-width="2"/><polygon points="160,80 157.3,87.5 152.7,83.4" fill="#1e3a8a"/><line x1="60" y1="190" x2="200" y2="190" stroke="#1e3a8a" stroke-width="2"/><polygon points="200,190 192.6,193.1 192.6,186.9" fill="#1e3a8a"/><text x="95" y="120" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">F₁ = 8.0 kN</text><text x="120" y="208" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">F₂ = 8.0 kN</text><path d="M 92 174 A 38 38 0 0 0 98 190" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="100" y="172" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">40°</text><line x1="240" y1="190" x2="290" y2="110" stroke="#1e3a8a" stroke-width="2"/><polygon points="290,110 288.7,117.9 283.5,114.6" fill="#1e3a8a"/><line x1="240" y1="190" x2="330" y2="190" stroke="#1e3a8a" stroke-width="2"/><polygon points="330,190 322.6,193.1 322.6,186.9" fill="#1e3a8a"/><line x1="330" y1="190" x2="290" y2="110" stroke="#1e3a8a" stroke-width="2"/><polygon points="290,110 296.1,115.2 290.5,118.0" fill="#1e3a8a"/><line x1="240" y1="190" x2="290" y2="110" stroke="#b42318" stroke-width="2.5"/><polygon points="290,110 288.7,117.9 283.5,114.6" fill="#b42318"/><text x="246" y="140" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#b42318" font-weight="normal">resultant</text><text x="250" y="215" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">close the triangle</text>
+        </svg>
+        <figcaption>Two 8.0 kN forces at 40° to each other. Closing the triangle gives a resultant of about 15 kN (7 cm at 1 cm = 2.0 kN).</figcaption>
+        </figure>
+
+        <div class="qp-exambox">
+            <h3>Exam tip &mdash; scale diagrams</h3>
+            <ul>
+                <li>Define a scale if the question doesn&rsquo;t give one</li>
+                <li>Draw the vectors carefully with a ruler</li>
+                <li>Make the length match the quantity &mdash; at 1 cm = 2.0 kN, an 8.0 kN force must be drawn 4 cm long</li>
+                <li>Close the triangle if you are solving for the resultant</li>
+            </ul>
+        </div>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Adding vectors by calculation</h3>
+
+        <p>In calculation questions you will nearly always be dealing with two vectors at right angles.</p>
+
+        <figure>
+        <svg viewBox="0 0 360 225" role="img" aria-label="Right-angled triangle with sides 10 metres and 5 metres and the resultant as the hypotenuse.">
+<line x1="60" y1="190" x2="260" y2="190" stroke="#1f2937" stroke-width="2"/><line x1="260" y1="190" x2="260" y2="90" stroke="#1f2937" stroke-width="2"/><line x1="60" y1="190" x2="260" y2="90" stroke="#b42318" stroke-width="2.5"/><text x="150" y="208" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">10 m</text><text x="272" y="145" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">5 m</text><text x="120" y="125" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#b42318" font-weight="normal">resultant</text><path d="M 90 190 A 30 30 0 0 0 86 177" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="93" y="178" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">θ</text><rect x="248" y="178" width="12" height="12" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="60" y="40" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1f2937" font-weight="normal">c² = a² + b²  →  c = √(5² + 10²) = √125 = 11.2 m</text><text x="60" y="62" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1f2937" font-weight="normal">tan θ = 5/10 = 0.5  →  θ = 26.6°</text>
+        </svg>
+        <figcaption>Two perpendicular displacements. The resultant is always the hypotenuse, so Pythagoras gives its magnitude and tan gives its angle.</figcaption>
+        </figure>
+
+        <div class="qp-rule">
+            <strong>For two perpendicular vectors</strong>
+            <p>Magnitude of the resultant: <em>F</em> = &radic;(<em>F</em><sub>1</sub><sup>2</sup> + <em>F</em><sub>2</sub><sup>2</sup>)</p>
+            <p>Angle to <em>F</em><sub>1</sub>: tan&thinsp;&theta; = <em>F</em><sub>2</sub> / <em>F</em><sub>1</sub></p>
+        </div>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Resolving a vector into components</h3>
+
+        <p>The same process run backwards. You are given the magnitude and the angle, and you split the vector into two perpendicular parts that add back up to it.</p>
+
+        <figure>
+        <svg viewBox="0 0 360 225" role="img" aria-label="A 10 newton vector at 50 degrees to the horizontal, resolved into horizontal and vertical components.">
+<line x1="60" y1="190" x2="230" y2="70" stroke="#b42318" stroke-width="2.5"/><polygon points="230,70 225.8,76.8 222.2,71.7" fill="#b42318"/><line x1="60" y1="190" x2="230" y2="190" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="5 4"/><line x1="230" y1="190" x2="230" y2="70" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="5 4"/><text x="140" y="135" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#b42318" font-weight="normal">10 N</text><path d="M 100 190 A 40 40 0 0 0 92 162" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="103" y="178" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">50°</text><text x="130" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">10 cos 50°</text><text x="240" y="135" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">10 sin 50°</text><text x="60" y="35" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#9ca3af" font-weight="normal">component opposite the angle = F sin θ</text><text x="60" y="53" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#9ca3af" font-weight="normal">component adjacent to the angle = F cos θ</text>
+        </svg>
+        <figcaption>Resolving a 10 N force into perpendicular components, given the angle to the horizontal.</figcaption>
+        </figure>
+
+        <figure>
+        <svg viewBox="0 0 360 225" role="img" aria-label="A 10 newton vector at 50 degrees to the vertical, resolved into components, showing the sine and cosine swap.">
+<line x1="190" y1="40" x2="190" y2="190" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="4 4"/><line x1="190" y1="190" x2="70" y2="70" stroke="#b42318" stroke-width="2.5"/><polygon points="70,70 77.4,73.0 73.0,77.4" fill="#b42318"/><line x1="190" y1="190" x2="70" y2="190" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="5 4"/><line x1="70" y1="190" x2="70" y2="70" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="5 4"/><text x="115" y="120" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#b42318" font-weight="normal">10 N</text><path d="M 190 140 A 50 50 0 0 0 157 120" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="163" y="135" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">50°</text><text x="125" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">10 sin 50°</text><text x="20" y="135" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">10 cos 50°</text><text x="210" y="100" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#7c3aed" font-weight="normal">the sin and cos<tspan x='210' dy='16'>components swap</tspan></text>
+        </svg>
+        <figcaption>The same vector with the angle measured from the vertical instead. The sine and cosine components swap over.</figcaption>
+        </figure>
+
+        <div class="qp-rule">
+            <strong>The rule that saves you every time</strong>
+            <p>The component <strong>opposite</strong> the angle is <em>F</em> sin&thinsp;&theta;.</p>
+            <p>The component <strong>adjacent</strong> to the angle is <em>F</em> cos&thinsp;&theta;.</p>
+            <p>That holds whether the angle is measured from the horizontal or the vertical &mdash; which is why the sine and cosine appear to swap when the setup changes. They don&rsquo;t; the rule is the same.</p>
+        </div>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Balanced forces and equilibrium</h3>
+
+        <p>Two forces on a point object balance only if they are equal and opposite. The object is then in <strong>equilibrium</strong> &mdash; at rest, or moving at constant velocity. This follows directly from Newton&rsquo;s first law.</p>
+
+        <figure>
+        <svg viewBox="0 0 360 265" role="img" aria-label="An object resting on a surface with the support force acting upwards and the weight acting downwards.">
+<rect x="120" y="110" width="110" height="50" fill="#fde68a" stroke="#1f2937" stroke-width="1.5"/><line x1="60" y1="160" x2="310" y2="160" stroke="#1f2937" stroke-width="2"/><line x1="175" y1="110" x2="175" y2="40" stroke="#1e3a8a" stroke-width="2"/><polygon points="175,40 178.1,47.4 171.9,47.4" fill="#1e3a8a"/><text x="182" y="70" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">S  (support)</text><line x1="175" y1="160" x2="175" y2="225" stroke="#b42318" stroke-width="2"/><polygon points="175,225 171.9,217.6 178.1,217.6" fill="#b42318"/><text x="182" y="205" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#b42318" font-weight="normal">W  (weight)</text><text x="60" y="250" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#9ca3af" font-weight="normal">S = W, so the resultant force is zero and the object is in equilibrium</text>
+        </svg>
+        <figcaption>An object at rest on a horizontal surface: the support force balances the weight.</figcaption>
+        </figure>
+
+        <p>With three forces, the object is in equilibrium if the resultant of any two is equal and opposite to the third. To check it: resolve every force along the same pair of perpendicular lines, then balance the components along each line.</p>
+
+        <figure>
+        <svg viewBox="0 0 360 250" role="img" aria-label="Three forces acting on a ball: 3 newtons up, 4 newtons right and 5 newtons at 37 degrees down-left.">
+<circle cx="180" cy="120" r="22" fill="none" stroke="#1f2937" stroke-width="2"/><line x1="180" y1="98" x2="180" y2="35" stroke="#1f2937" stroke-width="2"/><polygon points="180,35 183.1,42.4 176.9,42.4" fill="#1f2937"/><text x="186" y="50" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1f2937" font-weight="normal">3 N</text><line x1="202" y1="120" x2="300" y2="120" stroke="#1f2937" stroke-width="2"/><polygon points="300,120 292.6,123.1 292.6,116.9" fill="#1f2937"/><text x="255" y="112" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1f2937" font-weight="normal">4 N</text><line x1="162" y1="136" x2="70" y2="196" stroke="#b42318" stroke-width="2"/><polygon points="70,196 74.5,189.4 77.9,194.6" fill="#b42318"/><text x="78" y="180" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#b42318" font-weight="normal">5 N</text><line x1="202" y1="112" x2="290" y2="60" stroke="#7c3aed" stroke-width="2"/><polygon points="290,60 285.2,66.4 282.1,61.1" fill="#7c3aed"/><text x="240" y="70" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">resultant</text><path d="M 215 112 A 35 35 0 0 0 214 97" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="220" y="105" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">37°</text><text x="180" y="235" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">√(3² + 4²) = 5 N at 37° — equal and opposite to the third force</text>
+        </svg>
+        <figcaption>Three forces on a ball. The resultant of the 3 N and 4 N forces is 5 N at 37°, equal and opposite to the third force, so the object is in equilibrium.</figcaption>
+        </figure>
+
+        <div class="qp-rule">
+            <strong>Conditions for equilibrium (two or three coplanar forces at a point)</strong>
+            <p>The resultant force must be zero &mdash; the vector sum of all forces is zero.</p>
+            <p>The forces must be coplanar and concurrent: in the same plane, meeting at a point.</p>
+            <p>For three forces, they form a closed triangle when drawn tip to tail.</p>
+        </div>
+
+        <div class="qp-note-box">
+            <strong>Why this section matters more than it looks</strong>
+            <p>Finding the resultant of two perpendicular vectors, and splitting a vector into its components, come up in almost every mechanics problem and in several topics outside mechanics. Master these two and a lot of the rest becomes bookkeeping.</p>
+        </div>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Inclined planes</h3>
+
+        <figure>
+        <svg viewBox="0 0 360 285" role="img" aria-label="An object on an inclined plane with the support force, friction and weight marked, and the weight resolved along and perpendicular to the slope.">
+<line x1="40" y1="200" x2="320" y2="200" stroke="#1f2937" stroke-width="2"/><line x1="40" y1="200" x2="300" y2="100" stroke="#1f2937" stroke-width="2"/><path d="M 90 200 A 50 50 0 0 0 87 182" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="95" y="192" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">θ</text><rect x="150" y="128" width="46" height="34" fill="#fb923c" stroke="#1f2937" stroke-width="1.5" transform="rotate(-21 173 145)"/><line x1="173" y1="145" x2="120" y2="125" stroke="#1e3a8a" stroke-width="2"/><polygon points="120,125 128.0,124.7 125.8,130.5" fill="#1e3a8a"/><text x="100" y="118" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1e3a8a" font-weight="normal">S</text><line x1="173" y1="145" x2="232" y2="123" stroke="#b42318" stroke-width="2"/><polygon points="232,123 226.2,128.5 224.0,122.7" fill="#b42318"/><text x="238" y="120" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#b42318" font-weight="normal">F</text><line x1="173" y1="145" x2="173" y2="222" stroke="#1f2937" stroke-width="2"/><polygon points="173,222 169.9,214.6 176.1,214.6" fill="#1f2937"/><text x="178" y="218" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1f2937" font-weight="normal">mg</text><line x1="173" y1="145" x2="135" y2="160" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3"/><line x1="173" y1="145" x2="205" y2="168" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3"/><text x="96" y="178" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">mg sin θ</text><text x="200" y="186" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">mg cos θ</text><text x="180" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#9ca3af" font-weight="normal">mg sin θ = F  (along the slope)</text><text x="180" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#9ca3af" font-weight="normal">mg cos θ = S  (perpendicular to it)</text>
+        </svg>
+        <figcaption>An object at rest on a rough slope. The weight resolves into components parallel and perpendicular to the slope, balanced by friction and the support force.</figcaption>
+        </figure>
+
+        <p>The weight <em>mg</em> always acts vertically downwards, so there is an angle between the vertical and the line perpendicular to the slope. <strong>That angle is always equal to the angle of the slope.</strong> You can see it from the triangle: one angle must be 90° &minus; &theta;, and since the perpendicular makes a right angle with the slope, the remaining angle has to be &theta;.</p>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Suspended weights</h3>
+
+        <figure>
+        <svg viewBox="0 0 360 278" role="img" aria-label="A uniform beam suspended by two cables at 53 and 37 degrees from a single support, with the weight acting downwards.">
+<line x1="80" y1="70" x2="80" y2="30" stroke="#1f2937" stroke-width="1.5"/><text x="60" y="25" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">support</text><line x1="80" y1="70" x2="200" y2="150" stroke="#1e3a8a" stroke-width="2.5"/><line x1="80" y1="70" x2="300" y2="150" stroke="#1e3a8a" stroke-width="2.5"/><rect x="90" y="150" width="220" height="12" fill="#9ca3af" stroke="#1f2937" stroke-width="1.5"/><text x="190" y="62" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">A</text><text x="84" y="160" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">B</text><text x="305" y="172" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">C</text><text x="120" y="115" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1e3a8a" font-weight="normal">T₁</text><text x="245" y="110" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1e3a8a" font-weight="normal">T₂</text><path d="M 110 150 A 34 34 0 0 1 118 128" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="116" y="146" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">53°</text><path d="M 272 150 A 34 34 0 0 0 266 130" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="250" y="146" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">37°</text><line x1="200" y1="162" x2="200" y2="220" stroke="#b42318" stroke-width="2"/><polygon points="200,220 196.9,212.6 203.1,212.6" fill="#b42318"/><text x="206" y="200" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#b42318" font-weight="normal">mg</text><text x="180" y="246" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">Horizontal:  T₁ sin 53° = T₂ sin 37°</text><text x="180" y="263" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">Vertical:  T₁ cos 53° + T₂ cos 37° = mg</text>
+        </svg>
+        <figcaption>A uniform beam held by two cables at 53° and 37°. Horizontal components balance each other; vertical components together support the weight.</figcaption>
+        </figure>
+
+        <p>Express <em>T</em><sub>1</sub> in terms of <em>T</em><sub>2</sub> using the horizontal equation, substitute into the vertical equation to find <em>T</em><sub>2</sub>, then come back for <em>T</em><sub>1</sub>. Alternatively, draw the three forces as a closed triangle with the weight as the hypotenuse and use trigonometry directly.</p>
+        <h2 id="m2">Moments</h2>
+
+        <div class="qp-rule">
+            <strong>Definition</strong>
+            <p>The <strong>moment</strong> of a force about a point is the force multiplied by the <strong>perpendicular distance</strong> from the line of action of the force to that point.</p>
+            <p>moment (N m) = force (N) × distance (m)</p>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 235" role="img" aria-label="A uniform rod on a pivot with a 20 newton weight 2 metres away, giving a moment of 40 newton metres.">
+<rect x="60" y="100" width="260" height="10" fill="#9ca3af" stroke="#1f2937" stroke-width="1.5"/><polygon points="70,110 58,130 82,130" fill="#1f2937"/><text x="50" y="145" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">pivot</text><line x1="230" y1="110" x2="230" y2="180" stroke="#b42318" stroke-width="2"/><polygon points="230,180 226.9,172.6 233.1,172.6" fill="#b42318"/><text x="236" y="160" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#b42318" font-weight="normal">20 N</text><line x1="70" y1="88" x2="230" y2="88" stroke="#1f2937" stroke-width="1.5"/><text x="150" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">2 m</text><line x1="70" y1="88" x2="70" y2="100" stroke="#1f2937" stroke-width="1"/><line x1="230" y1="88" x2="230" y2="100" stroke="#1f2937" stroke-width="1"/><text x="60" y="215" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1f2937" font-weight="normal">moment = F × d = 20 × 2 = 40 N m</text>
+        </svg>
+        <figcaption>The moment of a force about a pivot is the force multiplied by the perpendicular distance from its line of action to the pivot.</figcaption>
+        </figure>
+
+        <div class="qp-note-box">
+            <strong>Why the distance matters</strong>
+            <p>Think about a door. Push near the hinge and it is hard to turn; push at the edge, far from the pivot, and it swings easily. Same force, bigger moment.</p>
+            <p>And it must be the <em>perpendicular</em> distance from the line of action &mdash; not the distance along the force.</p>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 230" role="img" aria-label="A rod balanced on a pivot with 40 newtons one metre to the left and 20 newtons two metres to the right.">
+<rect x="50" y="100" width="280" height="10" fill="#9ca3af" stroke="#1f2937" stroke-width="1.5"/><polygon points="190,110 178,130 202,130" fill="#1f2937"/><line x1="110" y1="110" x2="110" y2="180" stroke="#1e3a8a" stroke-width="2"/><polygon points="110,180 106.9,172.6 113.1,172.6" fill="#1e3a8a"/><text x="80" y="160" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1e3a8a" font-weight="normal">40 N</text><line x1="310" y1="110" x2="310" y2="180" stroke="#b42318" stroke-width="2"/><polygon points="310,180 306.9,172.6 313.1,172.6" fill="#b42318"/><text x="286" y="160" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#b42318" font-weight="normal">20 N</text><line x1="110" y1="88" x2="190" y2="88" stroke="#1f2937" stroke-width="1.5"/><text x="150" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">1 m</text><line x1="190" y1="88" x2="310" y2="88" stroke="#1f2937" stroke-width="1.5"/><text x="250" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">2 m</text><text x="40" y="212" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">anticlockwise: 40 × 1 = 40 N m        clockwise: 20 × 2 = 40 N m</text>
+        </svg>
+        <figcaption>A rod balanced about a pivot: the anticlockwise and clockwise moments are equal, so the rod is in equilibrium.</figcaption>
+        </figure>
+
+        <div class="qp-rule">
+            <strong>The principle of moments</strong>
+            <p>For an object in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments.</p>
+        </div>
+
+        <div class="qp-rule">
+            <strong>The two conditions for equilibrium</strong>
+            <p>1. The resultant <strong>force</strong> must be zero.</p>
+            <p>2. The resultant <strong>moment</strong> must be zero &mdash; clockwise moments equal anticlockwise moments.</p>
+        </div>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Centre of mass</h3>
+
+        <div class="qp-rule">
+            <strong>Definition</strong>
+            <p>The centre of mass of a body is the point through which a single force has <strong>no turning effect</strong>.</p>
+            <p>For a uniform solid, it is at the centre. If a question tells you an object is <em>uniform</em>, that is what it is telling you.</p>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 245" role="img" aria-label="A uniform rod of weight 80 newtons carrying a 200 newton load, supported by cables T1 and T2.">
+<rect x="70" y="110" width="250" height="12" fill="none" stroke="#1f2937" stroke-width="2"/><line x1="80" y1="110" x2="80" y2="40" stroke="#1e3a8a" stroke-width="2"/><polygon points="80,40 83.1,47.4 76.9,47.4" fill="#1e3a8a"/><text x="60" y="34" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1e3a8a" font-weight="normal">T₁</text><line x1="310" y1="110" x2="310" y2="40" stroke="#7c3aed" stroke-width="2"/><polygon points="310,40 313.1,47.4 306.9,47.4" fill="#7c3aed"/><text x="316" y="34" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#7c3aed" font-weight="normal">T₂</text><rect x="110" y="86" width="26" height="24" fill="#93c5fd" stroke="#1f2937" stroke-width="1.5"/><line x1="123" y1="122" x2="123" y2="180" stroke="#1e3a8a" stroke-width="2"/><polygon points="123,180 119.9,172.6 126.1,172.6" fill="#1e3a8a"/><text x="96" y="196" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1e3a8a" font-weight="normal">200 N</text><line x1="195" y1="122" x2="195" y2="180" stroke="#b42318" stroke-width="2"/><polygon points="195,180 191.9,172.6 198.1,172.6" fill="#b42318"/><text x="205" y="196" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#b42318" font-weight="normal">80 N</text><line x1="80" y1="74" x2="123" y2="74" stroke="#1f2937" stroke-width="1.2"/><text x="101" y="68" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#1f2937" font-weight="normal">0.5 m</text><line x1="80" y1="146" x2="320" y2="146" stroke="#1f2937" stroke-width="1.2"/><text x="200" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">2 m</text><text x="30" y="228" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">about T₁:  200(0.5) + 80(1) = T₂(2)  →  T₂ = 90 N      then  200 + 80 = 90 + T₁  →  T₁ = 190 N</text>
+        </svg>
+        <figcaption>A uniform rod carrying a 200 N load, held by two cables. Taking moments about T₁ removes it from the equation and gives T₂ directly.</figcaption>
+        </figure>
+
+        <div class="qp-exambox">
+            <h3>Exam tip &mdash; choose your pivot</h3>
+            <ul>
+                <li>You can take moments about <em>any</em> point, so choose the one that makes the problem simplest</li>
+                <li>Taking moments about an unknown force eliminates it, because its moment about itself is zero</li>
+                <li>Then use the other condition &mdash; zero resultant force &mdash; to find the force you removed</li>
+                <li>Unless the question names a point, this choice is yours and it can halve the work</li>
+            </ul>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 262" role="img" aria-label="A shelf hinged at one end and supported by a wire at 30 degrees, carrying a vase, with distances marked from the hinge.">
+<rect x="60" y="120" width="250" height="12" fill="#9ca3af" stroke="#1f2937" stroke-width="1.5"/><circle cx="66" cy="126" r="5" fill="#1f2937"/><text x="50" y="145" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">A</text><line x1="90" y1="40" x2="235" y2="120" stroke="#1f2937" stroke-width="2"/><text x="120" y="62" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">wire</text><line x1="190" y1="120" x2="190" y2="74" stroke="#7c3aed" stroke-width="2"/><polygon points="190,74 193.1,81.4 186.9,81.4" fill="#7c3aed"/><text x="196" y="70" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">T sin 30°</text><path d="M 212 120 A 30 30 0 0 0 208 106" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="196" y="116" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#1f2937" font-weight="normal">30°</text><line x1="140" y1="132" x2="140" y2="180" stroke="#1e3a8a" stroke-width="2"/><polygon points="140,180 136.9,172.6 143.1,172.6" fill="#1e3a8a"/><text x="112" y="196" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">2g</text><path d="M 252 106 q 8 -12 16 0 q -2 14 -8 14 q -6 0 -8 -14" fill="none" stroke="#1f2937" stroke-width="1.5"/><line x1="260" y1="132" x2="260" y2="180" stroke="#b42318" stroke-width="2"/><polygon points="260,180 256.9,172.6 263.1,172.6" fill="#b42318"/><text x="266" y="196" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#b42318" font-weight="normal">0.65g</text><line x1="66" y1="100" x2="140" y2="100" stroke="#1f2937" stroke-width="1"/><text x="103" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#1f2937" font-weight="normal">0.25 m</text><line x1="66" y1="208" x2="260" y2="208" stroke="#1f2937" stroke-width="1"/><text x="163" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#1f2937" font-weight="normal">0.45 m</text><text x="20" y="248" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">about A:  2g(0.25) + 0.65g(0.45) = T sin 30° (0.30)  →  T ≈ 50 N</text>
+        </svg>
+        <figcaption>A vase on a uniform shelf hinged at A and held by a wire at 30°. Only the vertical component of the tension produces an anticlockwise moment.</figcaption>
+        </figure>
+
+        <p>Forces at an angle appear in moments questions constantly, which is why resolving into components matters so much. Only the component perpendicular to the beam produces a moment about the hinge.</p>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Couples</h3>
+
+        <div class="qp-rule">
+            <strong>Definition</strong>
+            <p>A <strong>couple</strong> is a pair of equal and opposite coplanar forces acting on a body but <em>not</em> along the same line.</p>
+            <p>moment of a couple = <em>F</em> × <em>d</em>, where <em>d</em> is the perpendicular distance between the lines of action.</p>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 262" role="img" aria-label="A beam with two equal and opposite forces separated by a distance d, forming a couple.">
+<rect x="80" y="110" width="200" height="14" fill="#9ca3af" stroke="#1f2937" stroke-width="1.5"/><line x1="100" y1="110" x2="100" y2="45" stroke="#1e3a8a" stroke-width="2"/><polygon points="100,45 103.1,52.4 96.9,52.4" fill="#1e3a8a"/><text x="106" y="50" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1e3a8a" font-weight="normal">F</text><line x1="260" y1="124" x2="260" y2="190" stroke="#1e3a8a" stroke-width="2"/><polygon points="260,190 256.9,182.6 263.1,182.6" fill="#1e3a8a"/><text x="266" y="180" text-anchor="start" font-family="Inter, sans-serif" font-size="13" fill="#1e3a8a" font-weight="normal">F</text><line x1="100" y1="205" x2="260" y2="205" stroke="#1f2937" stroke-width="1.2"/><text x="180" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">d</text><line x1="100" y1="124" x2="100" y2="205" stroke="#1f2937" stroke-width="1" stroke-dasharray="3 3"/><line x1="260" y1="124" x2="260" y2="205" stroke="#1f2937" stroke-width="1" stroke-dasharray="3 3"/><text x="70" y="248" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#9ca3af" font-weight="normal">moment of a couple = F × d   (one of the forces, not both)</text>
+        </svg>
+        <figcaption>A couple: two equal and opposite coplanar forces not acting along the same line. The moment is one force times the perpendicular distance between them.</figcaption>
+        </figure>
+
+        <div class="qp-note-box">
+            <strong>Proving it</strong>
+            <p>Take moments about any arbitrary point P at distance <em>x</em> from one force. Total moment = <em>Fx</em> + <em>F</em>(<em>d</em> &minus; <em>x</em>) = <em>Fx</em> + <em>Fd</em> &minus; <em>Fx</em> = <em>Fd</em>. The <em>x</em> cancels, so the answer is the same wherever you take moments from.</p>
+            <p>Note that the two moments <strong>add</strong> rather than cancel, even though the forces are opposite, because both turn the body the same way.</p>
+        </div>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Tilting and toppling</h3>
+
+        <figure>
+        <svg viewBox="0 0 360 250" role="img" aria-label="Two bookcases: one tilted with its centre of mass still over the base, and one tilted far enough that the centre of mass has passed the pivot.">
+<rect x="50" y="60" width="70" height="140" fill="#fde68a" stroke="#1f2937" stroke-width="1.5"/><line x1="85" y1="60" x2="85" y2="215" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="4 3"/><circle cx="85" cy="130" r="4" fill="#b42318"/><line x1="120" y1="90" x2="165" y2="90" stroke="#1e3a8a" stroke-width="2"/><polygon points="165,90 157.6,93.1 157.6,86.9" fill="#1e3a8a"/><text x="126" y="82" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">F</text><polygon points="120,200 128,208 112,208" fill="#1f2937"/><text x="45" y="238" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">tilting — returns</text><g transform="rotate(22 285 200)"><rect x="250" y="60" width="70" height="140" fill="#fca5a5" stroke="#1f2937" stroke-width="1.5"/><line x1="285" y1="60" x2="285" y2="200" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="4 3"/><circle cx="285" cy="130" r="4" fill="#b42318"/></g><line x1="250" y1="200" x2="330" y2="200" stroke="#1f2937" stroke-width="1.5"/><line x1="250" y1="200" x2="250" y2="60" stroke="#1f2937" stroke-width="1" stroke-dasharray="3 3"/><text x="240" y="238" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">line of action past the pivot — topples</text>
+        </svg>
+        <figcaption>Tilting and toppling. While the vertical line from the centre of mass falls inside the base the object returns; once it passes the pivot edge, the weight turns it over.</figcaption>
+        </figure>
+
+        <p><strong>Tilting</strong> is when a force raises an object on one side. Remove the force and it drops back. <strong>Toppling</strong> happens once the vertical line through the centre of mass passes outside the base &mdash; at that point the weight stops providing an anticlockwise moment about the pivot edge and starts providing a clockwise one, and the object goes over.</p>
+        <h2 id="m3">Motion along a straight line</h2>
+
+        <div class="qp-rule">
+            <strong>The five definitions</strong>
+            <p><strong>Displacement</strong> &mdash; distance in a given direction.</p>
+            <p><strong>Speed</strong> &mdash; change of distance per unit time.</p>
+            <p><strong>Velocity</strong> &mdash; speed in a given direction.</p>
+            <p><strong>Acceleration</strong> &mdash; the rate of change of velocity.</p>
+            <p>Distance and speed are scalars. Displacement, velocity and acceleration are vectors.</p>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 245" role="img" aria-label="Distance against time for constant speed, a straight line of constant gradient.">
+<line x1="50" y1="200" x2="340" y2="200" stroke="#1f2937" stroke-width="1.5"/><line x1="50" y1="200" x2="50" y2="30" stroke="#1f2937" stroke-width="1.5"/><text x="195.0" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937">time</text><text x="20" y="115.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 20 115.0)">distance</text><line x1="50" y1="200" x2="330" y2="50" stroke="#1e3a8a" stroke-width="2.5"/><text x="230" y="110" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">constant gradient</text>
+        </svg>
+        <figcaption>Constant speed: the distance&ndash;time graph is a straight line, because the gradient is the speed.</figcaption>
+        </figure>
+
+        <figure>
+        <svg viewBox="0 0 360 245" role="img" aria-label="Distance against time for changing speed, a curve of increasing gradient.">
+<line x1="50" y1="200" x2="340" y2="200" stroke="#1f2937" stroke-width="1.5"/><line x1="50" y1="200" x2="50" y2="30" stroke="#1f2937" stroke-width="1.5"/><text x="195.0" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937">time</text><text x="20" y="115.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 20 115.0)">distance</text><path d="M50 200 C 150 195 230 150 330 45" fill="none" stroke="#1e3a8a" stroke-width="2.5"/><text x="170" y="95" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">gradient increasing<tspan x='170' dy='15'>→ speeding up</tspan></text>
+        </svg>
+        <figcaption>Changing speed: the gradient of the distance&ndash;time graph changes, so the speed changes.</figcaption>
+        </figure>
+
+        <figure>
+        <svg viewBox="0 0 360 245" role="img" aria-label="A curved distance-time graph with a chord showing average speed and a tangent showing instantaneous speed.">
+<line x1="50" y1="200" x2="340" y2="200" stroke="#1f2937" stroke-width="1.5"/><line x1="50" y1="200" x2="50" y2="30" stroke="#1f2937" stroke-width="1.5"/><text x="195.0" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937">time</text><text x="20" y="115.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 20 115.0)">distance</text><path d="M50 200 C 150 195 230 150 330 45" fill="none" stroke="#1e3a8a" stroke-width="2.5"/><line x1="140" y1="230" x2="290" y2="70" stroke="#b42318" stroke-width="2"/><circle cx="212" cy="155" r="4" fill="#b42318"/><line x1="50" y1="200" x2="330" y2="45" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="6 4"/><text x="205" y="100" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#b42318" font-weight="normal">tangent → instantaneous speed</text><text x="60" y="70" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">chord → average speed</text>
+        </svg>
+        <figcaption>Average speed is the total distance over the total time (the chord). Instantaneous speed is the gradient of the tangent at that point.</figcaption>
+        </figure>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Acceleration</h3>
+
+        <p>Acceleration is the rate of change of velocity, so it is a vector. Positive when speeding up, negative when slowing down. You find it from the <strong>gradient of a velocity&ndash;time graph</strong>.</p>
+
+        <figure>
+        <svg viewBox="0 0 360 245" role="img" aria-label="Velocity against time for uniform acceleration, a straight line.">
+<line x1="50" y1="200" x2="340" y2="200" stroke="#1f2937" stroke-width="1.5"/><line x1="50" y1="200" x2="50" y2="30" stroke="#1f2937" stroke-width="1.5"/><text x="195.0" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937">time</text><text x="20" y="115.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 20 115.0)">velocity</text><line x1="50" y1="200" x2="330" y2="50" stroke="#1e3a8a" stroke-width="2.5"/><text x="210" y="120" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">constant gradient = uniform acceleration</text>
+        </svg>
+        <figcaption>Uniform acceleration: the velocity&ndash;time graph is a straight line, and its gradient is the acceleration.</figcaption>
+        </figure>
+
+        <figure>
+        <svg viewBox="0 0 360 245" role="img" aria-label="Velocity against time for non-uniform acceleration, a curve with decreasing gradient.">
+<line x1="50" y1="200" x2="340" y2="200" stroke="#1f2937" stroke-width="1.5"/><line x1="50" y1="200" x2="50" y2="30" stroke="#1f2937" stroke-width="1.5"/><text x="195.0" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937">time</text><text x="20" y="115.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 20 115.0)">velocity</text><path d="M50 200 C 120 120 200 80 330 60" fill="none" stroke="#1e3a8a" stroke-width="2.5"/><text x="170" y="160" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">gradient changes<tspan x='170' dy='15'>→ acceleration changes</tspan></text>
+        </svg>
+        <figcaption>Non-uniform acceleration: the gradient of the velocity&ndash;time graph changes. The acceleration at a point is the gradient of the tangent there.</figcaption>
+        </figure>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">The SUVAT equations</h3>
+
+        <div class="qp-eqn">
+            <em>a</em> = (<em>v</em> &minus; <em>u</em>) / <em>t</em>
+            <span class="qp-ann">rearranging this gives the first SUVAT equation</span>
+        </div>
+
+        <table class="qp-table">
+            <thead><tr><th></th><th>Equation</th><th>Missing variable</th></tr></thead>
+            <tbody>
+                <tr><td>1</td><td class="qp-eq"><em>v</em> = <em>u</em> + <em>at</em></td><td><em>s</em></td></tr>
+                <tr><td>2</td><td class="qp-eq"><em>s</em> = &frac12;(<em>u</em> + <em>v</em>)<em>t</em></td><td><em>a</em></td></tr>
+                <tr><td>3</td><td class="qp-eq"><em>s</em> = <em>ut</em> + &frac12;<em>at</em><sup>2</sup></td><td><em>v</em></td></tr>
+                <tr><td>4</td><td class="qp-eq"><em>s</em> = <em>vt</em> &minus; &frac12;<em>at</em><sup>2</sup></td><td><em>u</em></td></tr>
+                <tr><td>5</td><td class="qp-eq"><em>v</em><sup>2</sup> = <em>u</em><sup>2</sup> + 2<em>as</em></td><td><em>t</em></td></tr>
+            </tbody>
+        </table>
+
+        <div class="qp-exambox">
+            <h3>How to pick the right one</h3>
+            <ul>
+                <li><em>s</em> displacement, <em>u</em> initial velocity, <em>v</em> final velocity, <em>a</em> acceleration, <em>t</em> time</li>
+                <li>List what the question gives you, then choose the equation whose only unknown is the thing you want</li>
+                <li>They&rsquo;re on the formula sheet, but knowing them saves you looking</li>
+                <li>You don&rsquo;t need to derive them &mdash; you need to apply them</li>
+            </ul>
+        </div>
+
+        <div class="qp-rule">
+            <strong>Free fall</strong>
+            <p>Every object falls at the same rate regardless of mass, assuming no air resistance. The acceleration of free fall is <em>g</em> = 9.81 m s<sup>&minus;2</sup>.</p>
+            <p>That is why weight is written as <em>mg</em>: weight is a force, and force = mass × acceleration.</p>
+        </div>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Distance vs displacement, speed vs velocity</h3>
+
+        <p>Throw a ball 2 m straight up and catch it back at the same point. It has travelled a <strong>distance</strong> of 4 m but its <strong>displacement</strong> is zero. The graphs diverge after the peak.</p>
+
+        <figure>
+        <svg viewBox="0 0 360 235" role="img" aria-label="Two graphs side by side: distance against time rising then continuing to rise, and displacement against time rising then returning to zero.">
+<line x1="45" y1="180" x2="175" y2="180" stroke="#1f2937" stroke-width="1.5"/><line x1="45" y1="180" x2="45" y2="30" stroke="#1f2937" stroke-width="1.5"/><text x="110.0" y="212" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937">time</text><text x="15" y="105.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 15 105.0)">distance</text><path d="M45 180 C 72 118 93 92 110 92 C 127 92 148 66 175 38" fill="none" stroke="#1e3a8a" stroke-width="2.5"/><text x="110" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">distance&ndash;time</text><line x1="230" y1="180" x2="350" y2="180" stroke="#1f2937" stroke-width="1.5"/><line x1="230" y1="180" x2="230" y2="30" stroke="#1f2937" stroke-width="1.5"/><text x="290.0" y="212" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937">time</text><text x="200" y="105.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 200 105.0)">displacement</text><path d="M230 180 C 250 100 265 68 285 68 C 305 68 325 112 350 180" fill="none" stroke="#7c3aed" stroke-width="2.5"/><text x="290" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">displacement&ndash;time</text>
+        </svg>
+        <figcaption>A ball thrown straight up and returning to the start. Distance keeps increasing to 4 m; displacement rises to 2 m and comes back to zero.</figcaption>
+        </figure>
+
+        <figure>
+        <svg viewBox="0 0 360 235" role="img" aria-label="Speed against time forming a V shape, and velocity against time as a straight line crossing zero into negative values.">
+<line x1="45" y1="180" x2="175" y2="180" stroke="#1f2937" stroke-width="1.5"/><line x1="45" y1="180" x2="45" y2="30" stroke="#1f2937" stroke-width="1.5"/><text x="110.0" y="212" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937">time</text><text x="15" y="105.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" transform="rotate(-90 15 105.0)">speed</text><line x1="45" y1="40" x2="110" y2="178" stroke="#1e3a8a" stroke-width="2.5"/><line x1="110" y1="178" x2="175" y2="40" stroke="#1e3a8a" stroke-width="2.5"/><text x="110" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">speed&ndash;time</text><line x1="230" y1="110" x2="350" y2="110" stroke="#1f2937" stroke-width="1.5"/><line x1="230" y1="180" x2="230" y2="30" stroke="#1f2937" stroke-width="1.5"/><line x1="235" y1="40" x2="345" y2="178" stroke="#7c3aed" stroke-width="2.5"/><text x="224" y="116" text-anchor="end" font-family="Inter, sans-serif" font-size="10" fill="#9ca3af" font-weight="normal">0</text><text x="290" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">velocity&ndash;time</text><text x="355" y="114" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">t</text>
+        </svg>
+        <figcaption>The same throw. Speed falls to zero and rises again (a V). Velocity falls through zero and goes negative, because the ball reverses direction.</figcaption>
+        </figure>
+
+        <div class="qp-note-box">
+            <strong>At maximum height</strong>
+            <p>The velocity is momentarily zero, which is why the gradient is flat at the top of the displacement&ndash;time graph. The acceleration is still <em>g</em> downwards throughout &mdash; it never stops.</p>
+        </div>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Areas under graphs</h3>
+
+        <figure>
+        <svg viewBox="0 0 360 240" role="img" aria-label="A velocity-time graph crossing zero, with the positive area above the axis and the negative area below shaded.">
+<line x1="60" y1="110" x2="330" y2="110" stroke="#1f2937" stroke-width="1.5"/><line x1="60" y1="190" x2="60" y2="30" stroke="#1f2937" stroke-width="1.5"/><polygon points="65,40 195,110 65,110" fill="#bfdbfe" stroke="none"/><polygon points="195,110 325,180 325,110" fill="#fecaca" stroke="none"/><line x1="65" y1="40" x2="325" y2="180" stroke="#7c3aed" stroke-width="2.5"/><text x="100" y="88" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1e3a8a" font-weight="normal">+ area</text><text x="255" y="132" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#b42318" font-weight="normal">− area</text><text x="338" y="114" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">t</text><text x="40" y="35" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">v</text><text x="50" y="222" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">area under a velocity–time graph = displacement  (the two cancel, so total displacement is zero)</text>
+        </svg>
+        <figcaption>Area under a velocity&ndash;time graph gives displacement. Above the axis it is positive, below it is negative, and here they cancel exactly.</figcaption>
+        </figure>
+
+        <div class="qp-rule">
+            <strong>What the areas mean</strong>
+            <p>Area under a <strong>speed</strong>&ndash;time graph = <strong>distance</strong> travelled.</p>
+            <p>Area under a <strong>velocity</strong>&ndash;time graph = <strong>displacement</strong>.</p>
+            <p>Area under an <strong>acceleration</strong>&ndash;time graph = <strong>change in velocity</strong>, since <em>a</em>&Delta;<em>t</em> = &Delta;<em>v</em>.</p>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 175" role="img" aria-label="Three linked boxes: displacement, velocity and acceleration, with differentiate arrows one way and integrate arrows the other.">
+<rect x="20" y="70" width="90" height="46" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.5"/><text x="65" y="98" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">displacement</text><rect x="135" y="70" width="90" height="46" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.5"/><text x="180" y="98" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">velocity</text><rect x="250" y="70" width="95" height="46" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.5"/><text x="297" y="98" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="normal">acceleration</text><line x1="112" y1="84" x2="133" y2="84" stroke="#b42318" stroke-width="1.8"/><polygon points="133,84 125.6,87.1 125.6,80.9" fill="#b42318"/><text x="122" y="76" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#b42318" font-weight="normal">differentiate</text><line x1="133" y1="104" x2="112" y2="104" stroke="#047857" stroke-width="1.8"/><polygon points="112,104 119.4,100.9 119.4,107.1" fill="#047857"/><text x="122" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#047857" font-weight="normal">integrate</text><line x1="227" y1="84" x2="248" y2="84" stroke="#b42318" stroke-width="1.8"/><polygon points="248,84 240.6,87.1 240.6,80.9" fill="#b42318"/><text x="238" y="76" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#b42318" font-weight="normal">differentiate</text><line x1="248" y1="104" x2="227" y2="104" stroke="#047857" stroke-width="1.8"/><polygon points="227,104 234.4,100.9 234.4,107.1" fill="#047857"/><text x="238" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#047857" font-weight="normal">integrate</text><text x="180" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">gradient going right, area going left</text>
+        </svg>
+        <figcaption>The chain linking the three quantities. Gradients take you one way, areas take you back.</figcaption>
+        </figure>
+
+        <h2 id="m4">Projectile motion</h2>
+
+        <div class="qp-rule">
+            <strong>Definition</strong>
+            <p>A <strong>projectile</strong> is an object given an initial velocity that then moves freely under gravity alone, with no propulsion.</p>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 225" role="img" aria-label="A parabolic projectile trajectory with the initial velocity resolved into horizontal and vertical components.">
+<line x1="40" y1="200" x2="340" y2="200" stroke="#1f2937" stroke-width="1.5"/><path d="M55 200 C 110 70 230 70 300 200" fill="none" stroke="#1e3a8a" stroke-width="2.5"/><line x1="55" y1="200" x2="110" y2="150" stroke="#b42318" stroke-width="2"/><polygon points="110,150 106.6,157.3 102.5,152.7" fill="#b42318"/><text x="60" y="145" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#b42318" font-weight="normal">u</text><line x1="55" y1="200" x2="110" y2="200" stroke="#7c3aed" stroke-width="2"/><polygon points="110,200 102.6,203.1 102.6,196.9" fill="#7c3aed"/><text x="78" y="216" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">uₓ</text><line x1="55" y1="200" x2="55" y2="150" stroke="#047857" stroke-width="2"/><polygon points="55,150 58.1,157.4 51.9,157.4" fill="#047857"/><text x="32" y="170" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#047857" font-weight="normal">u_y</text><path d="M 90 200 A 35 35 0 0 0 86 184" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="93" y="192" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">θ</text><circle cx="178" cy="83" r="5" fill="#1f2937"/><text x="150" y="70" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">v_y = 0</text><line x1="300" y1="160" x2="300" y2="200" stroke="#d97706" stroke-width="2"/><polygon points="300,200 296.9,192.6 303.1,192.6" fill="#d97706"/><text x="306" y="180" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#d97706" font-weight="normal">g</text>
+        </svg>
+        <figcaption>A projectile follows a parabola: constant horizontal velocity combined with constant downward acceleration.</figcaption>
+        </figure>
+
+        <div class="qp-rule">
+            <strong>The idea the whole topic rests on</strong>
+            <p>Horizontal and vertical motion are <strong>independent</strong>. Gravity acts vertically, so it only affects vertical motion. Ignoring air resistance there is no horizontal force, so horizontal velocity is constant.</p>
+            <p>But they <strong>share the same time of flight</strong>. That is the bridge between them, and it is how almost every projectile question is solved.</p>
+        </div>
+
+        <div class="qp-twocol">
+          <div>
+            <h3 style="text-transform:none;letter-spacing:0;font-size:1.05rem;color:var(--gray-900);margin-top:0">Horizontal</h3>
+            <ul>
+                <li>No horizontal force (ignoring air resistance)</li>
+                <li>Horizontal velocity <em>u</em><sub>x</sub> is constant</li>
+                <li><em>x</em> = <em>u</em><sub>x</sub><em>t</em></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="text-transform:none;letter-spacing:0;font-size:1.05rem;color:var(--gray-900);margin-top:0">Vertical</h3>
+            <ul>
+                <li>Gravity acts downwards with constant acceleration <em>g</em></li>
+                <li><em>v</em><sub>y</sub> = <em>u</em><sub>y</sub> + <em>gt</em></li>
+                <li><em>y</em> = <em>u</em><sub>y</sub><em>t</em> + &frac12;<em>gt</em><sup>2</sup></li>
+            </ul>
+          </div>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 272" role="img" aria-label="A projectile launched at 45 degrees from point P, reaching maximum height, with the horizontal displacement marked.">
+<line x1="40" y1="195" x2="340" y2="195" stroke="#1f2937" stroke-width="1.5"/><path d="M60 195 C 110 90 180 70 230 95" fill="none" stroke="#1e3a8a" stroke-width="2.5"/><circle cx="230" cy="95" r="5" fill="#1f2937"/><line x1="60" y1="195" x2="125" y2="135" stroke="#b42318" stroke-width="2"/><polygon points="125,135 121.7,142.3 117.5,137.7" fill="#b42318"/><text x="78" y="140" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#b42318" font-weight="normal">u</text><path d="M 95 195 A 35 35 0 0 0 92 173" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="100" y="186" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#1f2937" font-weight="normal">45°</text><text x="52" y="212" text-anchor="start" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">P</text><line x1="60" y1="110" x2="230" y2="110" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/><text x="145" y="104" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">horizontal displacement = ?</text><text x="30" y="240" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">vertical:  0 = u_y − 9.81(2)  →  u_y = 19.6 m s⁻¹,  so u = 19.6 / sin 45°</text><text x="30" y="258" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">horizontal:  uₓ = u cos 45° = 19.6  →  s = uₓt = 19.6 × 2 ≈ 39 m</text>
+        </svg>
+        <figcaption>A ball launched at 45° reaches maximum height after 2.0 s. At the peak the vertical velocity is zero, which is the condition that unlocks the question.</figcaption>
+        </figure>
+
+        <div class="qp-note-box">
+            <strong>The two conditions that unlock projectile questions</strong>
+            <p>At <strong>maximum height</strong>, the vertical velocity is zero &mdash; the ball is changing direction at that instant.</p>
+            <p>When the projectile <strong>returns to its launch height</strong>, the vertical displacement is zero.</p>
+            <p>Either one gives you an equation you can solve for the time.</p>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 360 280" role="img" aria-label="A projectile launched at 35 degrees at 25 metres per second, with the full range marked.">
+<line x1="40" y1="195" x2="340" y2="195" stroke="#1f2937" stroke-width="1.5"/><path d="M60 195 C 130 60 240 60 310 195" fill="none" stroke="#1e3a8a" stroke-width="2.5"/><line x1="60" y1="195" x2="128" y2="140" stroke="#b42318" stroke-width="2"/><polygon points="128,140 124.2,147.1 120.3,142.2" fill="#b42318"/><text x="78" y="142" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#b42318" font-weight="normal">25 m s⁻¹</text><path d="M 95 195 A 35 35 0 0 0 93 174" fill="none" stroke="#1f2937" stroke-width="1.2"/><text x="101" y="187" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#1f2937" font-weight="normal">35°</text><line x1="60" y1="205" x2="310" y2="205" stroke="#7c3aed" stroke-width="1.5"/><text x="185" y="222" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">range = uₓt</text><text x="25" y="248" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">vertical, s = 0:   0 = 25 sin35° t − 4.9t²   →   t = 2.93 s</text><text x="25" y="266" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">horizontal:   s = 25 cos35° × 2.93 ≈ 60 m</text>
+        </svg>
+        <figcaption>When the time of flight isn&rsquo;t given, find it from the vertical motion first &mdash; then use it horizontally. Both share the same time.</figcaption>
+        </figure>
+
+        <p>If the time of flight isn&rsquo;t given, you cannot get the horizontal displacement directly &mdash; you have to find the time from the <em>vertical</em> motion first, because gravity is what brings the projectile back down. Then feed that time into the horizontal equation.</p>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Air resistance</h3>
+
+        <figure>
+        <svg viewBox="0 0 360 238" role="img" aria-label="Two projectile trajectories compared: a symmetrical parabola without air resistance and a lower, shorter, asymmetrical path with it.">
+<line x1="40" y1="195" x2="340" y2="195" stroke="#1f2937" stroke-width="1.5"/><path d="M55 195 C 125 55 245 55 315 195" fill="none" stroke="#1e3a8a" stroke-width="2.5"/><text x="250" y="80" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#1e3a8a" font-weight="normal">no air resistance</text><path d="M55 195 C 115 85 185 85 225 195" fill="none" stroke="#b42318" stroke-width="2.5" stroke-dasharray="6 4"/><text x="118" y="150" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#b42318" font-weight="normal">with air resistance</text><text x="40" y="222" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">lower, shorter, and no longer symmetrical</text>
+        </svg>
+        <figcaption>Air resistance opposes motion throughout, so the path is lower, the range shorter, and the trajectory loses its symmetry.</figcaption>
+        </figure>
+
+        <div class="qp-exambox">
+            <h3>What you actually need for air resistance</h3>
+            <ul>
+                <li>It&rsquo;s qualitative only &mdash; you will never be asked to calculate a path with drag</li>
+                <li>It always acts <strong>opposite to motion</strong> and <strong>increases with speed</strong></li>
+                <li>It reduces horizontal speed, range, maximum height and vertical speed on the way up</li>
+                <li>Know the shape: lower, shorter, and <strong>not symmetrical</strong></li>
+                <li>If a question says &ldquo;ignore air resistance&rdquo;, use SUVAT as normal. If it doesn&rsquo;t, describe the qualitative effects</li>
+            </ul>
+        </div>
+
+        <h3 style="text-transform:none;letter-spacing:0;font-size:1.1rem;color:var(--gray-900)">Drag and terminal speed</h3>
+
+        <p>Air resistance is one case of <strong>drag</strong> &mdash; the resistive force on anything moving through a fluid. It increases with speed and depends on the object&rsquo;s shape and area. Because it grows with speed, it can eventually balance another force.</p>
+
+        <figure>
+        <svg viewBox="0 0 360 232" role="img" aria-label="Three stages of a falling object: no drag at release, growing drag while speeding up, and drag equal to weight at terminal speed.">
+<circle cx="80" cy="95" r="16" fill="#93c5fd" stroke="#1f2937" stroke-width="1.5"/><line x1="80" y1="111" x2="80" y2="170" stroke="#b42318" stroke-width="2"/><polygon points="80,170 76.9,162.6 83.1,162.6" fill="#b42318"/><text x="86" y="160" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#b42318" font-weight="normal">W</text><text x="80" y="200" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">at release</text><circle cx="190" cy="95" r="16" fill="#93c5fd" stroke="#1f2937" stroke-width="1.5"/><line x1="190" y1="111" x2="190" y2="170" stroke="#b42318" stroke-width="2"/><polygon points="190,170 186.9,162.6 193.1,162.6" fill="#b42318"/><text x="196" y="160" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#b42318" font-weight="normal">W</text><line x1="190" y1="79" x2="190" y2="47" stroke="#1e3a8a" stroke-width="2"/><polygon points="190,47 193.1,54.4 186.9,54.4" fill="#1e3a8a"/><text x="196" y="59" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#1e3a8a" font-weight="normal">drag</text><text x="190" y="200" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">speeding up</text><circle cx="300" cy="95" r="16" fill="#93c5fd" stroke="#1f2937" stroke-width="1.5"/><line x1="300" y1="111" x2="300" y2="170" stroke="#b42318" stroke-width="2"/><polygon points="300,170 296.9,162.6 303.1,162.6" fill="#b42318"/><text x="306" y="160" text-anchor="start" font-family="Inter, sans-serif" font-size="11" fill="#b42318" font-weight="normal">W</text><line x1="300" y1="79" x2="300" y2="20" stroke="#1e3a8a" stroke-width="2"/><polygon points="300,20 303.1,27.4 296.9,27.4" fill="#1e3a8a"/><text x="306" y="32" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#1e3a8a" font-weight="normal">drag</text><text x="300" y="200" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">terminal speed</text><text x="300" y="218" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#047857" font-weight="normal">balanced</text>
+        </svg>
+        <figcaption>A falling object. Drag starts at zero and grows with speed until it equals the weight &mdash; at which point the resultant force is zero and the speed stops changing.</figcaption>
+        </figure>
+
+        <div class="qp-rule">
+            <strong>Terminal speed</strong>
+            <p>At release there is no drag, so the acceleration is the full <em>g</em>. As the object speeds up, drag increases and the acceleration falls. When drag equals weight there is no resultant force, so the object stops accelerating and falls at constant <strong>terminal speed</strong>.</p>
+        </div>
+
+        <div class="qp-cta">
+            <p><strong>Mechanics is where most Paper 1 marks are won and lost</strong>, and almost all of them go on sign conventions and resolving vectors rather than on the physics itself. I tutor AQA A-level physics one-to-one and in small groups.</p>
+            <a href="booking.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book a session</a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="images/logo.png" alt="dlztutors Logo" class="footer-logo">
+                        <h3 class="brand-name footer-brand-name">dlztutors</h3>
+                    </div>
+                    <p>Specialist AQA A-Level Physics tutoring. Free question banks with full mark schemes for every specification point.</p>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@dlztutors" title="Follow DLZ Tutors on TikTok" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.instagram.com/dlztutors/" title="Follow DLZ Tutors on Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/1FSB8qPioY/?mibextid=wwXIfr" title="Follow DLZ Tutors on Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="booking.html">One-to-One Tutoring</a></li>
+                        <li><a href="booking.html">Small Group Sessions</a></li>
+                        <li><a href="booking.html">Physics Academy</a></li>
+                        <li><a href="materials.html">Study Materials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="materials.html">Condensed Notes</a></li>
+                        <li><a href="questions.html">AQA Question Banks</a></li>
+                        <li><a href="materials.html">Practice Papers</a></li>
+                        <li><a href="materials.html">Revision Guides</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@dlztutors.com</li>
+                        <li><i class="fas fa-phone"></i> +44 7456507570</li>
+                        <li><i class="fas fa-map-marker-alt"></i> London, UK</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DLZ Tutors. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
