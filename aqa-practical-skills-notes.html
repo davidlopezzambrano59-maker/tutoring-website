@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQA A-Level Physics: Practical Skills &amp; Uncertainties (Paper 3) | DLZ Tutors</title>
+    <meta name="description" content="AQA A-level practical skills notes for Paper 3: resolution, readings versus measurements, zero error, combining uncertainties, error bars, gradient uncertainty and techniques for improving accuracy.">
+    <link rel="canonical" href="https://dlztutors.co.uk/aqa-practical-skills-notes.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/logo.png">
+    <link rel="stylesheet" href="styles.css?v=5">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="images/logo.png" alt="DLZ Tutors Logo" class="nav-logo">
+                <div class="nav-text">
+                    <h2 class="brand-name">dlztutors</h2>
+                    <span class="nav-tagline handwriting">leveraging knowledge</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="questions.html" class="nav-link">Questions</a></li>
+                <li><a href="materials.html" class="nav-link active">Notes</a></li>
+                <li><a href="course.html" class="nav-link">Tutoring</a></li>
+                <li><a href="insights.html" class="nav-link">Insights</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="booking.html" class="nav-cta">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header questions-header">
+        <div class="container">
+            <div class="header-content">
+                <span class="header-badge">Revision Notes</span>
+                <h1>AQA A-Level Physics: Practical Skills</h1>
+                <p>Paper 3 Section A &mdash; uncertainties, error bars and practical technique. The part of the course that applies to every topic.</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="qp-main">
+
+        <nav class="qp-crumbs" aria-label="Breadcrumb">
+            <a href="materials.html">Revision Notes</a> &rsaquo; Practical skills and data analysis
+        </nav>
+
+        <div class="qp-toc">
+            <strong>On this page</strong>
+            <ol><li><a href="#p1">Resolution, readings and measurements</a></li><li><a href="#p2">Getting an uncertainty from your data</a></li><li><a href="#p3">Combining uncertainties</a></li><li><a href="#p4">Uncertainties on graphs</a></li><li><a href="#p5">Improving accuracy</a></li><li><a href="#p6">Instruments worth knowing</a></li></ol>
+        </div>
+
+        <h2 id="p1">Resolution, readings and measurements</h2>
+
+        <div class="qp-rule">
+            <strong>Resolution</strong>
+            <p>The smallest change an instrument can detect &mdash; the size of one division on its scale.</p>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 420 188" role="img" aria-label="A thermometer read at one point beside a ruler used to measure an object, which requires reading both ends.">
+<text x="100" y="20" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#047857" font-weight="600">READING</text><rect x="60" y="40" width="80" height="110" rx="6" fill="#f8fafc" stroke="#1f2937" stroke-width="1.6"/><rect x="92" y="52" width="16" height="86" rx="8" fill="#fff" stroke="#1f2937" stroke-width="1.3"/><rect x="94" y="96" width="12" height="40" fill="#b42318"/><line x1="112" y1="60" x2="122" y2="60" stroke="#1f2937" stroke-width="1.1"/><line x1="112" y1="70" x2="122" y2="70" stroke="#1f2937" stroke-width="1.1"/><line x1="112" y1="80" x2="122" y2="80" stroke="#1f2937" stroke-width="1.1"/><line x1="112" y1="90" x2="122" y2="90" stroke="#1f2937" stroke-width="1.1"/><line x1="112" y1="100" x2="122" y2="100" stroke="#1f2937" stroke-width="1.1"/><line x1="112" y1="110" x2="122" y2="110" stroke="#1f2937" stroke-width="1.1"/><line x1="112" y1="120" x2="122" y2="120" stroke="#1f2937" stroke-width="1.1"/><line x1="112" y1="130" x2="122" y2="130" stroke="#1f2937" stroke-width="1.1"/><line x1="150" y1="96" x2="116" y2="96" stroke="#7c3aed" stroke-width="1.6"/><polygon points="116,96 123.4,92.9 123.4,99.1" fill="#7c3aed"/><text x="154" y="100" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#7c3aed" font-weight="normal">one judgement</text><text x="100" y="172" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#047857" font-weight="normal">uncertainty = ±½ resolution</text><line x1="196" y1="14" x2="196" y2="196" stroke="#9ca3af" stroke-width="1.2"/><text x="310" y="20" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#d97706" font-weight="600">MEASUREMENT</text><line x1="230" y1="118" x2="390" y2="118" stroke="#1f2937" stroke-width="1.6"/><line x1="230" y1="118" x2="230" y2="106" stroke="#1f2937" stroke-width="1.3"/><line x1="240" y1="118" x2="240" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="250" y1="118" x2="250" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="260" y1="118" x2="260" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="270" y1="118" x2="270" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="280" y1="118" x2="280" y2="106" stroke="#1f2937" stroke-width="1.3"/><line x1="290" y1="118" x2="290" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="300" y1="118" x2="300" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="310" y1="118" x2="310" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="320" y1="118" x2="320" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="330" y1="118" x2="330" y2="106" stroke="#1f2937" stroke-width="1.3"/><line x1="340" y1="118" x2="340" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="350" y1="118" x2="350" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="360" y1="118" x2="360" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="370" y1="118" x2="370" y2="111" stroke="#1f2937" stroke-width="1.3"/><line x1="380" y1="118" x2="380" y2="106" stroke="#1f2937" stroke-width="1.3"/><line x1="390" y1="118" x2="390" y2="111" stroke="#1f2937" stroke-width="1.3"/><rect x="252" y="124" width="112" height="22" fill="#dbeafe" stroke="#1f2937" stroke-width="1.4"/><line x1="252" y1="92" x2="252" y2="114" stroke="#7c3aed" stroke-width="1.5"/><polygon points="252,114 248.9,106.6 255.1,106.6" fill="#7c3aed"/><line x1="364" y1="92" x2="364" y2="114" stroke="#7c3aed" stroke-width="1.5"/><polygon points="364,114 360.9,106.6 367.1,106.6" fill="#7c3aed"/><text x="252" y="86" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#7c3aed" font-weight="normal">judgement 1</text><text x="364" y="86" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#7c3aed" font-weight="normal">judgement 2</text><text x="310" y="172" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d97706" font-weight="normal">uncertainty = ±1 full resolution</text>
+        </svg>
+        <figcaption>A <strong>reading</strong> needs one judgement against a scale. A <strong>measurement</strong> needs two &mdash; both ends &mdash; so it carries twice the uncertainty.</figcaption>
+        </figure>
+
+        <table>
+            <thead><tr><th></th><th>Reading</th><th>Measurement</th></tr></thead>
+            <tbody>
+            <tr><td>Judgements needed</td><td>One</td><td>Two &mdash; both ends</td></tr>
+            <tr><td>Zero error possible?</td><td>No &mdash; the instrument is calibrated</td><td>Yes</td></tr>
+            <tr><td>Absolute uncertainty</td><td>&plusmn;&frac12; resolution</td><td>&plusmn;1 full resolution</td></tr>
+            <tr><td>Examples</td><td>Thermometer, voltmeter, top-pan balance, measuring cylinder</td><td>Ruler, stopwatch, protractor, vernier calliper</td></tr>
+            </tbody>
+        </table>
+
+        <figure>
+        <svg viewBox="0 0 470 180" role="img" aria-label="A block aligned with the zero of a ruler, and the same block offset from zero creating a zero error.">
+<line x1="50" y1="96" x2="226" y2="96" stroke="#1f2937" stroke-width="1.6"/><line x1="50" y1="96" x2="50" y2="84" stroke="#1f2937" stroke-width="1.3"/><line x1="61" y1="96" x2="61" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="72" y1="96" x2="72" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="83" y1="96" x2="83" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="94" y1="96" x2="94" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="105" y1="96" x2="105" y2="84" stroke="#1f2937" stroke-width="1.3"/><line x1="116" y1="96" x2="116" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="127" y1="96" x2="127" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="138" y1="96" x2="138" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="149" y1="96" x2="149" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="160" y1="96" x2="160" y2="84" stroke="#1f2937" stroke-width="1.3"/><line x1="171" y1="96" x2="171" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="182" y1="96" x2="182" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="193" y1="96" x2="193" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="204" y1="96" x2="204" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="215" y1="96" x2="215" y2="84" stroke="#1f2937" stroke-width="1.3"/><line x1="226" y1="96" x2="226" y2="89" stroke="#1f2937" stroke-width="1.3"/><rect x="50" y="102" width="132" height="22" fill="#dcfce7" stroke="#1f2937" stroke-width="1.4"/><text x="116" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#047857" font-weight="normal">lined up with zero</text><text x="116" y="164" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#047857" font-weight="normal">no zero error</text><line x1="238" y1="20" x2="238" y2="180" stroke="#9ca3af" stroke-width="1.2"/><line x1="278" y1="96" x2="454" y2="96" stroke="#1f2937" stroke-width="1.6"/><line x1="278" y1="96" x2="278" y2="84" stroke="#1f2937" stroke-width="1.3"/><line x1="289" y1="96" x2="289" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="300" y1="96" x2="300" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="311" y1="96" x2="311" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="322" y1="96" x2="322" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="333" y1="96" x2="333" y2="84" stroke="#1f2937" stroke-width="1.3"/><line x1="344" y1="96" x2="344" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="355" y1="96" x2="355" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="366" y1="96" x2="366" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="377" y1="96" x2="377" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="388" y1="96" x2="388" y2="84" stroke="#1f2937" stroke-width="1.3"/><line x1="399" y1="96" x2="399" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="410" y1="96" x2="410" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="421" y1="96" x2="421" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="432" y1="96" x2="432" y2="89" stroke="#1f2937" stroke-width="1.3"/><line x1="443" y1="96" x2="443" y2="84" stroke="#1f2937" stroke-width="1.3"/><line x1="454" y1="96" x2="454" y2="89" stroke="#1f2937" stroke-width="1.3"/><rect x="300" y="102" width="132" height="22" fill="#fee2e2" stroke="#1f2937" stroke-width="1.4"/><line x1="278" y1="76" x2="300" y2="76" stroke="#b42318" stroke-width="1.6"/><polygon points="300,76 292.6,79.1 292.6,72.9" fill="#b42318"/><line x1="300" y1="76" x2="278" y2="76" stroke="#b42318" stroke-width="1.6"/><polygon points="278,76 285.4,72.9 285.4,79.1" fill="#b42318"/><text x="289" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#b42318" font-weight="normal">gap</text><text x="356" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#b42318" font-weight="normal">not lined up</text><text x="356" y="164" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#b42318" font-weight="normal">zero error — now two judgements</text>
+        </svg>
+        <figcaption>If the object isn&rsquo;t sitting exactly on zero you have to judge <em>both</em> ends, which is what turns a reading into a measurement.</figcaption>
+        </figure>
+
+        <div class="qp-exambox">
+            <h3>Why the stopwatch is a measurement</h3>
+            <ul>
+                <li>You make <strong>two</strong> judgements &mdash; when to start it and when to stop it &mdash; so it carries the full resolution, not half</li>
+                <li>Human reaction time is a separate problem on top of that, which is why <strong>light gates</strong> are the standard improvement</li>
+            </ul>
+        </div>
+
+        <h2 id="p2">Getting an uncertainty from your data</h2>
+
+        <div class="qp-rule">
+            <strong>From a set of repeated readings</strong>
+            <p>Absolute uncertainty = <strong>&frac12; &times; range</strong>, quoted either side of the mean.</p>
+        </div>
+
+        <div class="qp-note-box">
+            <strong>Worked example</strong>
+            <p>Readings: 4.8, 5.2, 5.3, 5.0, 4.6 m s<sup>&minus;1</sup></p>
+            <p>Mean = 24.9 / 5 = <strong>5.0</strong> &nbsp;&middot;&nbsp; Range = 5.3 &minus; 4.6 = 0.7 &nbsp;&middot;&nbsp; Half range = <strong>0.35</strong></p>
+            <p>Result: <strong>5.0 &plusmn; 0.35 m s<sup>&minus;1</sup></strong></p>
+        </div>
+
+        <div class="qp-rule">
+            <strong>From a single value with no uncertainty given</strong>
+            <p>Assume <strong>&plusmn;1 in the last significant figure</strong>.</p>
+            <p>p.d. = 5.27 V &rarr; &plusmn;0.01 V</p>
+        </div>
+
+        <div class="qp-eqn">percentage uncertainty = (absolute uncertainty / measurement) &times; 100</div>
+
+        <h2 id="p3">Combining uncertainties</h2>
+
+        <figure>
+        <svg viewBox="0 0 446 232" role="img" aria-label="Four boxes giving the rules for combining uncertainties when adding, multiplying, raising to a power and taking a root.">
+<rect x="16" y="16" width="198" height="84" rx="7" fill="#f8fafc" stroke="#1e3a8a" stroke-width="1.6"/><text x="115.0" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="600">adding or subtracting</text><text x="115.0" y="60" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">add the ABSOLUTE uncertainties</text><text x="115.0" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#9ca3af" font-weight="normal">(10±1) + (5±1) − (8±2) = 7 ± 4</text><rect x="232" y="16" width="198" height="84" rx="7" fill="#f8fafc" stroke="#b42318" stroke-width="1.6"/><text x="331.0" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#b42318" font-weight="600">multiplying or dividing</text><text x="331.0" y="60" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">add the PERCENTAGE uncertainties</text><text x="331.0" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#9ca3af" font-weight="normal">5% + 2.2% = 7.2%</text><rect x="16" y="116" width="198" height="84" rx="7" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.6"/><text x="115.0" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#7c3aed" font-weight="600">raising to a power</text><text x="115.0" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">multiply the % by the power</text><text x="115.0" y="180" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#9ca3af" font-weight="normal">v² → double it: 14.4%</text><rect x="232" y="116" width="198" height="84" rx="7" fill="#f8fafc" stroke="#047857" stroke-width="1.6"/><text x="331.0" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#047857" font-weight="600">taking a root</text><text x="331.0" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">divide the % by the root</text><text x="331.0" y="180" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#9ca3af" font-weight="normal">√ → halve it</text><text x="223" y="218" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d97706" font-weight="normal">note the first one: you ADD the absolute uncertainties even when SUBTRACTING</text>
+        </svg>
+        <figcaption>The four rules. Everything in Paper 3 Section A comes back to these.</figcaption>
+        </figure>
+
+        <div class="qp-note-box">
+            <strong>Worked example &mdash; adding and subtracting</strong>
+            <p><em>s</em><sub>1</sub> = 10 &plusmn; 1 m, &nbsp; <em>s</em><sub>2</sub> = 5 &plusmn; 1 m, &nbsp; <em>s</em><sub>3</sub> = &minus;8 &plusmn; 2 m</p>
+            <p><em>s</em><sub>total</sub> = 10 + 5 &minus; 8 = <strong>7 m</strong>, and the uncertainty is 1 + 1 + 2 = <strong>&plusmn;4 m</strong></p>
+            <p>Note that the uncertainties still <strong>add</strong> even though one of the terms was subtracted. Uncertainty never cancels.</p>
+        </div>
+
+        <div class="qp-note-box">
+            <strong>Worked example &mdash; multiplying and dividing</strong>
+            <p><em>v</em> = <em>d</em>/<em>t</em>, with <em>d</em> = 20 &plusmn; 1 m and <em>t</em> = 4.5 &plusmn; 0.1 s</p>
+            <p><em>v</em> = 20/4.5 = <strong>4.4 m s<sup>&minus;1</sup></strong></p>
+            <p>% in <em>d</em> = 1/20 = <strong>5%</strong> &nbsp;&middot;&nbsp; % in <em>t</em> = 0.1/4.5 = <strong>2.2%</strong> &nbsp;&middot;&nbsp; total = <strong>7.2%</strong></p>
+            <p>So <em>v</em> = 4.4 &plusmn; 7.2%, which converts back to <strong>4.4 &plusmn; 0.3 m s<sup>&minus;1</sup></strong></p>
+            <p>And for <em>v</em><sup>2</sup> = 19.4, double the percentage: <strong>19.4 &plusmn; 14.4%</strong></p>
+        </div>
+
+        <h2 id="p4">Uncertainties on graphs</h2>
+
+        <figure>
+        <svg viewBox="0 0 440 296" role="img" aria-label="A scatter graph with vertical error bars, a line of best fit and a steeper worst fit line passing through all the bars.">
+<line x1="48" y1="250" x2="370" y2="250" stroke="#1f2937" stroke-width="1.4"/><line x1="48" y1="250" x2="48" y2="30" stroke="#1f2937" stroke-width="1.4"/><text x="370" y="266" text-anchor="end" font-family="Inter, sans-serif" font-size="11" fill="#1f2937" font-weight="normal">x</text><text x="42" y="40" text-anchor="end" font-family="Inter, sans-serif" font-size="12" fill="#1f2937" font-weight="normal">y</text><line x1="70" y1="196" x2="70" y2="232" stroke="#1f2937" stroke-width="1.5"/><line x1="64" y1="196" x2="76" y2="196" stroke="#1f2937" stroke-width="1.5"/><line x1="64" y1="232" x2="76" y2="232" stroke="#1f2937" stroke-width="1.5"/><circle cx="70" cy="214" r="3.2" fill="#1f2937"/><line x1="132" y1="164" x2="132" y2="200" stroke="#1f2937" stroke-width="1.5"/><line x1="126" y1="164" x2="138" y2="164" stroke="#1f2937" stroke-width="1.5"/><line x1="126" y1="200" x2="138" y2="200" stroke="#1f2937" stroke-width="1.5"/><circle cx="132" cy="182" r="3.2" fill="#1f2937"/><line x1="194" y1="128" x2="194" y2="164" stroke="#1f2937" stroke-width="1.5"/><line x1="188" y1="128" x2="200" y2="128" stroke="#1f2937" stroke-width="1.5"/><line x1="188" y1="164" x2="200" y2="164" stroke="#1f2937" stroke-width="1.5"/><circle cx="194" cy="146" r="3.2" fill="#1f2937"/><line x1="256" y1="98" x2="256" y2="134" stroke="#1f2937" stroke-width="1.5"/><line x1="250" y1="98" x2="262" y2="98" stroke="#1f2937" stroke-width="1.5"/><line x1="250" y1="134" x2="262" y2="134" stroke="#1f2937" stroke-width="1.5"/><circle cx="256" cy="116" r="3.2" fill="#1f2937"/><line x1="318" y1="60" x2="318" y2="96" stroke="#1f2937" stroke-width="1.5"/><line x1="312" y1="60" x2="324" y2="60" stroke="#1f2937" stroke-width="1.5"/><line x1="312" y1="96" x2="324" y2="96" stroke="#1f2937" stroke-width="1.5"/><circle cx="318" cy="78" r="3.2" fill="#1f2937"/><line x1="56" y1="228" x2="340" y2="64" stroke="#1e3a8a" stroke-width="2.2"/><line x1="56" y1="246" x2="340" y2="52" stroke="#b42318" stroke-width="1.8" stroke-dasharray="6 4"/><text x="348" y="60" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#1e3a8a" font-weight="normal">best fit</text><text x="348" y="46" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#b42318" font-weight="normal">worst fit</text><line x1="140" y1="208" x2="134" y2="192" stroke="#9ca3af" stroke-width="1.3"/><polygon points="134,192 137.4,195.6 133.8,197.0" fill="#9ca3af"/><text x="146" y="214" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#9ca3af" font-weight="normal">error bar: full height = 2 × absolute uncertainty</text><text x="210" y="282" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">the worst-fit line must still pass through EVERY error bar</text>
+        </svg>
+        <figcaption>Draw the steepest (or shallowest) line that still threads every error bar. The difference between its gradient and the best-fit gradient is the uncertainty.</figcaption>
+        </figure>
+
+        <div class="qp-exambox">
+            <h3>The error bar trap</h3>
+            <ul>
+                <li>The <strong>full height</strong> of an error bar is <strong>twice</strong> the absolute uncertainty &mdash; it extends one uncertainty above and one below the point</li>
+                <li>So reading the whole bar as the uncertainty doubles your answer. Halve it</li>
+            </ul>
+        </div>
+
+        <figure>
+        <svg viewBox="0 0 440 228" role="img" aria-label="Two boxes giving the absolute and percentage uncertainty in a gradient from the best and worst fit lines.">
+<rect x="20" y="20" width="400" height="76" rx="7" fill="#f8fafc" stroke="#1e3a8a" stroke-width="1.5"/><text x="220" y="44" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1e3a8a" font-weight="600">absolute uncertainty in the gradient</text><text x="220" y="74" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1f2937" font-weight="normal">| m(best) − m(worst) |</text><rect x="20" y="110" width="400" height="76" rx="7" fill="#f8fafc" stroke="#b42318" stroke-width="1.5"/><text x="220" y="134" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#b42318" font-weight="600">percentage uncertainty in the gradient</text><text x="220" y="164" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#1f2937" font-weight="normal">| m(best) − m(worst) |  ÷  m(best)  × 100</text><text x="220" y="212" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#9ca3af" font-weight="normal">the intercept works exactly the same way, with c in place of m</text>
+        </svg>
+        <figcaption>Once you have the two gradients the rest is arithmetic. The same two formulae handle the intercept.</figcaption>
+        </figure>
+
+        <div class="qp-rule">
+            <strong>The alternative method</strong>
+            <p>Some questions ask for the steepest and shallowest lines rather than best and worst. Then:</p>
+            <p style="text-align:center">absolute uncertainty = (<em>m</em><sub>max</sub> &minus; <em>m</em><sub>min</sub>) / 2</p>
+            <p>Both methods are accepted &mdash; just don&rsquo;t mix them halfway through.</p>
+        </div>
+
+        <h2 id="p5">Improving accuracy</h2>
+
+        <figure>
+        <svg viewBox="0 0 420 202" role="img" aria-label="An eye directly above a scale reading correctly, and an eye at an angle reading the wrong value.">
+<line x1="70" y1="130" x2="238" y2="130" stroke="#1f2937" stroke-width="1.6"/><line x1="70" y1="130" x2="70" y2="118" stroke="#1f2937" stroke-width="1.3"/><line x1="82" y1="130" x2="82" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="94" y1="130" x2="94" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="106" y1="130" x2="106" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="118" y1="130" x2="118" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="130" y1="130" x2="130" y2="118" stroke="#1f2937" stroke-width="1.3"/><line x1="142" y1="130" x2="142" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="154" y1="130" x2="154" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="166" y1="130" x2="166" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="178" y1="130" x2="178" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="190" y1="130" x2="190" y2="118" stroke="#1f2937" stroke-width="1.3"/><line x1="202" y1="130" x2="202" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="214" y1="130" x2="214" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="226" y1="130" x2="226" y2="123" stroke="#1f2937" stroke-width="1.3"/><line x1="238" y1="130" x2="238" y2="123" stroke="#1f2937" stroke-width="1.3"/><rect x="94" y="136" width="96" height="20" fill="#dbeafe" stroke="#1f2937" stroke-width="1.4"/><circle cx="130" cy="52" r="10" fill="none" stroke="#047857" stroke-width="1.8"/><line x1="130" y1="62" x2="130" y2="120" stroke="#047857" stroke-width="1.6"/><line x1="130" y1="100" x2="130" y2="122" stroke="#047857" stroke-width="1.5"/><polygon points="130,122 127.7,116.5 132.3,116.5" fill="#047857"/><text x="130" y="36" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#047857" font-weight="normal">eye directly above</text><circle cx="244" cy="52" r="10" fill="none" stroke="#b42318" stroke-width="1.8"/><line x1="244" y1="62" x2="150" y2="120" stroke="#b42318" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="170" y1="108" x2="152" y2="119" stroke="#b42318" stroke-width="1.5"/><polygon points="152,119 155.5,114.1 157.9,118.1" fill="#b42318"/><text x="262" y="40" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#b42318" font-weight="normal">eye at an angle →</text><text x="276" y="56" text-anchor="start" font-family="Inter, sans-serif" font-size="10" fill="#b42318" font-weight="normal">reads the wrong value</text><text x="200" y="186" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#7c3aed" font-weight="normal">fix it with a mirror scale, a set square, or a fiducial marker</text>
+        </svg>
+        <figcaption>Parallax error: looking at a scale from an angle shifts where the object appears to sit.</figcaption>
+        </figure>
+
+        <table>
+            <thead><tr><th>Problem</th><th>Fix</th></tr></thead>
+            <tbody>
+            <tr><td>Random error in readings</td><td>Repeat and take a <strong>mean</strong></td></tr>
+            <tr><td>Systematic error / zero error</td><td><strong>Calibrate</strong> the instrument, or check it reads zero before starting</td></tr>
+            <tr><td>Parallax</td><td>Mirror scale, set square, eye level with the scale</td></tr>
+            <tr><td>Knowing when a pendulum passes the centre</td><td><strong>Fiducial marker</strong> at the equilibrium position</td></tr>
+            <tr><td>Human reaction time</td><td><strong>Light gates</strong> or sensors instead of a stopwatch</td></tr>
+            <tr><td>Timing a single swing</td><td>Time <strong>10 oscillations</strong> and divide &mdash; cuts the percentage uncertainty tenfold</td></tr>
+            </tbody>
+        </table>
+
+        <h2 id="p6">Instruments worth knowing</h2>
+
+        <table>
+            <thead><tr><th>Instrument</th><th>What it&rsquo;s for</th><th>Typical resolution</th></tr></thead>
+            <tbody>
+            <tr><td><strong>Micrometer</strong></td><td>Small lengths &mdash; wire diameter, sheet thickness</td><td>0.01 mm</td></tr>
+            <tr><td><strong>Vernier calliper</strong></td><td>Internal and external dimensions</td><td>0.1 mm</td></tr>
+            <tr><td><strong>Light gates</strong></td><td>Timing &mdash; removes human reaction error</td><td>Very high</td></tr>
+            <tr><td><strong>Data logger</strong></td><td>Automatic recording over time</td><td>Depends on sensor</td></tr>
+            <tr><td><strong>Electronic balance</strong></td><td>Mass</td><td>0.01 g</td></tr>
+            <tr><td><strong>Thermocouple</strong></td><td>Rapid temperature changes and small differences</td><td>&mdash;</td></tr>
+            </tbody>
+        </table>
+
+        <div class="qp-note-box">
+            <strong>If an oscilloscope comes up</strong>
+            <p>The <strong>y-axis is voltage</strong> and the <strong>x-axis is time</strong>. Read the period off the horizontal scale, then <em>f</em> = 1/<em>T</em>.</p>
+        </div>
+
+        <div class="qp-exambox">
+            <h3>Expect an equation you have never seen</h3>
+            <ul>
+                <li>Paper 3 deliberately hands you unfamiliar relationships. You are not expected to recognise them</li>
+                <li>The method is always the same: identify which quantity goes on each axis to get a straight line, then match it to <em>y</em> = <em>mx</em> + <em>c</em></li>
+                <li>Whatever multiplies <em>x</em> is the gradient &mdash; so rearrange until the thing you want is sitting there</li>
+            </ul>
+        </div>
+
+        <div class="qp-cta">
+            <p><strong>Paper 3 is the one students revise last and lose the most marks on.</strong> I tutor AQA A-level physics one-to-one and in small groups.</p>
+            <a href="booking.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book a session</a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <img src="images/logo.png" alt="dlztutors Logo" class="footer-logo">
+                        <h3 class="brand-name footer-brand-name">dlztutors</h3>
+                    </div>
+                    <p>Specialist AQA A-Level Physics tutoring. Free question banks with full mark schemes for every specification point.</p>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@dlztutors" title="Follow DLZ Tutors on TikTok" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.instagram.com/dlztutors/" title="Follow DLZ Tutors on Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/1FSB8qPioY/?mibextid=wwXIfr" title="Follow DLZ Tutors on Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="booking.html">One-to-One Tutoring</a></li>
+                        <li><a href="booking.html">Small Group Sessions</a></li>
+                        <li><a href="booking.html">Physics Academy</a></li>
+                        <li><a href="materials.html">Study Materials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="materials.html">Condensed Notes</a></li>
+                        <li><a href="questions.html">AQA Question Banks</a></li>
+                        <li><a href="materials.html">Practice Papers</a></li>
+                        <li><a href="materials.html">Revision Guides</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@dlztutors.com</li>
+                        <li><i class="fas fa-phone"></i> +44 7456507570</li>
+                        <li><i class="fas fa-map-marker-alt"></i> London, UK</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DLZ Tutors. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
