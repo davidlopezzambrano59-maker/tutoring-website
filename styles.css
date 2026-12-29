@@ -4573,3 +4573,20 @@ p {
 .qp-toc li { margin-bottom: .3rem; }
 .qp-toc a { color: var(--primary-color); text-decoration: none; }
 .qp-toc a:hover { text-decoration: underline; }
+
+
+/* ---- Topic cards with notes not yet published ---- */
+.material-card.material-soon { background: var(--gray-50); border-style: dashed; }
+.material-card.material-soon .material-icon { opacity: 0.55; }
+.material-card.material-soon h4 { color: var(--gray-700); }
+.soon-badge {
+    display: inline-block;
+    background: var(--gray-200);
+    color: var(--gray-600);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 2px 10px;
+    border-radius: 999px;
+}
+.material-card.material-soon .material-actions { justify-content: flex-start; }
