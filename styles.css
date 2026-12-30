@@ -4209,7 +4209,7 @@ p {
     margin: var(--spacing-lg) 0;
     font-size: var(--font-size-sm);
 }
-.qp-data strong {
+.qp-data > strong {
     display: block;
     font-size: var(--font-size-xs);
     text-transform: uppercase;
@@ -4379,7 +4379,7 @@ p {
     border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
     margin: var(--spacing-lg) 0;
 }
-.qp-misconception strong {
+.qp-misconception > strong {
     display: block;
     font-size: var(--font-size-xs);
     text-transform: uppercase;
@@ -4396,7 +4396,7 @@ p {
     border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
     margin: var(--spacing-lg) 0;
 }
-.qp-keyidea strong {
+.qp-keyidea > strong {
     display: block;
     font-size: var(--font-size-xs);
     text-transform: uppercase;
@@ -4539,7 +4539,7 @@ p {
     border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
     margin: var(--spacing-lg) 0;
 }
-.qp-rule strong { display:block; font-size: var(--font-size-xs); text-transform: uppercase;
+.qp-rule > strong { display:block; font-size: var(--font-size-xs); text-transform: uppercase;
     letter-spacing:.06em; color: var(--error-color); margin-bottom: var(--spacing-sm); }
 .qp-rule p:last-child { margin-bottom: 0; }
 
@@ -4550,7 +4550,7 @@ p {
     border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
     margin: var(--spacing-lg) 0;
 }
-.qp-note-box strong { display:block; font-size: var(--font-size-xs); text-transform: uppercase;
+.qp-note-box > strong { display:block; font-size: var(--font-size-xs); text-transform: uppercase;
     letter-spacing:.06em; color:#7c3aed; margin-bottom: var(--spacing-sm); }
 .qp-note-box p:last-child { margin-bottom: 0; }
 
@@ -4590,3 +4590,41 @@ p {
     border-radius: 999px;
 }
 .material-card.material-soon .material-actions { justify-content: flex-start; }
+
+
+/* ---- Callout boxes: tighter spacing, inline highlights ---- */
+/* Only the box TITLE is a block heading. Highlighted words inside a
+   sentence stay inline so the sentence doesn't break apart. */
+.qp-rule, .qp-note-box, .qp-misconception, .qp-keyidea {
+    padding: 0.8rem 1.15rem;
+    margin: 1.2rem 0;
+}
+.qp-rule > strong, .qp-note-box > strong, .qp-misconception > strong,
+.qp-keyidea > strong, .qp-data > strong { margin-bottom: 0.3rem; }
+
+.qp-rule p, .qp-note-box p, .qp-misconception p, .qp-keyidea p, .qp-data p {
+    margin: 0 0 0.45rem;
+    line-height: 1.55;
+}
+.qp-rule p:last-child, .qp-note-box p:last-child, .qp-misconception p:last-child,
+.qp-keyidea p:last-child, .qp-data p:last-child { margin-bottom: 0; }
+
+.qp-rule li, .qp-note-box li, .qp-misconception li, .qp-keyidea li {
+    margin-bottom: 0.3rem; line-height: 1.55;
+}
+
+/* highlighted words keep their emphasis without becoming headings */
+.qp-rule p strong, .qp-rule li strong { color: #991b1b; font-weight: 700; }
+.qp-note-box p strong, .qp-note-box li strong { color: #5b21b6; font-weight: 700; }
+.qp-misconception p strong, .qp-misconception li strong { color: #991b1b; font-weight: 700; }
+.qp-keyidea p strong, .qp-keyidea li strong { color: var(--primary-color); font-weight: 700; }
+.qp-data p strong, .qp-data li strong { color: #92400e; font-weight: 700; }
+
+.qp-exambox { padding: 1rem 1.2rem; margin: 1.4rem 0; }
+.qp-exambox li { margin-bottom: 0.35rem; line-height: 1.55; }
+
+/* equation boxes: tighter, and tighter still when stacked */
+.qp-eqn { margin: 1.1rem 0; padding: 0.8rem 1rem; }
+.qp-eqn + .qp-eqn { margin-top: 0.55rem; }
+.qp-main ul, .qp-main ol { margin: 0 0 0.9rem; }
+.qp-main > ul > li, .qp-main > ol > li { margin-bottom: 0.35rem; line-height: 1.6; }
