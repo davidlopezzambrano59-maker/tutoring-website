@@ -964,14 +964,13 @@ p {
 .footer-logo {
     height: 80px;
     width: auto;
-    filter: brightness(0) invert(1); /* Makes logo white */
     transition: all 0.3s ease;
     object-fit: contain;
 }
 
 .footer-logo:hover {
     transform: scale(1.05);
-    filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(255, 255, 255, 0.5));
+    filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.45));
 }
 
 .footer-section h3 {

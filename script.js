@@ -472,7 +472,7 @@ function sendEmailNotification(data) {
     // This is a placeholder for email notification functionality
     // In a real implementation, you would send this data to your backend
     const emailData = {
-        to: 'info@elitephysics.com', // Your email
+        to: 'davidlopezzambrano59@gmail.com', // Your email
         subject: `New Tutoring Application from ${data.firstName} ${data.lastName}`,
         html: generateEmailTemplate(data)
     };
