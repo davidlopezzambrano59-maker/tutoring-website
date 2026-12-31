@@ -160,8 +160,10 @@ function initScrollAnimations() {
 
 function animateCounter(element) {
     const target = element.textContent;
+    const digits = target.replace(/[^\d]/g, '');
+    if (!digits) return;            // nothing numeric to count to — leave the text alone
     const isPercentage = target.includes('%');
-    const numericTarget = parseInt(target.replace(/[^\d]/g, ''));
+    const numericTarget = parseInt(digits, 10);
     let current = 0;
     const increment = numericTarget / 60; // 60 frames for 1 second at 60fps
     
